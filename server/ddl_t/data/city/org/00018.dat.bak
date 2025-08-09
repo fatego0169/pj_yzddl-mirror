@@ -1,0 +1,26 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1566748847,])
+SaveDbase2 (["orgnpcid":(["25027":12046234,"25022":12046236,]),])
+Orgid 18
+Orgname "约炮会"
+Orgcontent ""
+Masterid 3848
+Mastername "酥丶"
+RankData ([4:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"三阶会员","ofichat":0,]),3:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"二阶会员","ofichat":0,]),2:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"一阶会员","ofichat":0,]),12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([1563711594:(["type":2,"data":({"宝宝专用",}),]),1563710681:(["type":2,"data":({"扑街丶元素",}),]),1563710426:(["type":2,"data":({"BOSS",}),]),1563710394:(["type":2,"data":({"大斧头",}),]),1563116984:(["type":1,"data":({"酥丶","白骨精",}),]),1563109683:(["type":1,"data":({"酥丶","BOSS",}),]),1563710636:(["type":2,"data":({"扑街丶魔剑",}),]),])
+Total 7
+adv ""
+daily ""
+openmap 1
+Members (["2881":(["exp":35,"family":110,"race":1,"time":1565092849,"level":60,"rank":12,"npcexp":35,"desc":"","id":"gl45625803#2","name":"白骨精",]),"3056":(["rank":12,"family":111,"race":1,"desc":"","id":"z645745","time":1564837006,"name":"倾城绝纞","level":86,]),"3948":(["exp":100,"family":200,"race":1,"time":1566096487,"level":36,"rank":12,"desc":"","id":"x645745#2","name":"倾城青果",]),"3947":(["rank":12,"family":100,"race":1,"desc":"","id":"z890711#2","time":1566096467,"name":"倾城清歌","level":38,]),"3949":(["exp":100,"family":200,"race":1,"time":1565929167,"level":31,"rank":12,"desc":"","id":"aa645745#2","name":"倾国倾程",]),"3848":(["exp":740,"family":121,"race":1,"time":1566547965,"level":90,"rank":1,"desc":"","id":"a64654535#2","name":"酥丶",]),"3876":(["rank":12,"family":200,"race":1,"desc":"","id":"w64654535","time":1564153502,"name":"supe仓库","level":29,]),])
+Joins ([])
+Exp 520
+Level 1
+skilllist ({})
+org_npc_map ([25022:(["exp":35,"dayexp":0,"level":1,]),])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([8:(["type":210180,"proctecnpc":21059,"team":2,"score":50,"basecash":15,"accpetnpc":21047,]),7:(["type":210170,"team":2,"score":100,"basecash":15,]),6:(["pk":1,"tasknpc":([25024:1,25022:1,25023:1,25021:1,]),"team":2,"score":100,"orgid":11,"orgname":"刺头","type":210160,"reducescore":500,"basecash":25,]),5:(["pk":1,"team":2,"score":100,"orgid":19,"orgname":"艹茓","type":210150,"reducescore":500,"basecash":20,]),4:(["pk":1,"itemid":370989,"team":2,"score":100,"orgid":11,"orgname":"刺头","type":210140,"reducescore":500,"basecash":25,]),3:(["type":210130,"tasknpc":([21046:1,21179:1,21040:1,21039:1,]),"team":1,"score":30,"basecash":10,]),2:(["type":210120,"mapid":403,"x":79,"y":24,"team":1,"score":20,"basecash":10,]),1:(["type":210110,"mapid":416,"x":199,"y":33,"itemid":370990,"team":1,"score":20,"basecash":10,]),])

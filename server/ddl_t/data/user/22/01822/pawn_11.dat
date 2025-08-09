@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 1822
+IdSerial 11
+Pawns (["02":(["life":8958,"large":10,"str":12,"magapg":1116,"mpg":2744,"apg":2310,"dex":31,"ownerid":1822,"mp":126,"friend":100,"pettype":22001,"name":"毛毛虫宝宝","spg":1824,"cps":52,"spi":17,"ele":({0,0,0,10,}),"inte":43,"headc":0,"con":25,"level":1,"dodg":1638,"skills":([]),"hitg":1515,"bind":0,"color":0,"magdpg":1600,"charactor":13802,"hpg":3816,"dpg":2592,"MaxGrow":3500,"baobao":1,"hp":260,"fight_obj":0,]),"01":(["str":45,"large":10,"life":8939,"magapg":1164,"mpg":2800,"apg":2616,"exp":1178,"dex":28,"ownerid":1822,"mp":224,"friend":1839,"pettype":22001,"name":"毛毛虫宝宝","spi":53,"cps":59,"spg":1710,"ele":({0,0,0,10,}),"inte":31,"sp":3,"fight_group":1,"headc":0,"con":41,"dodg":1380,"skills":(["10901":(/1,0,/),]),"level":8,"bind":0,"hitg":1620,"color":0,"magdpg":1440,"charactor":13813,"hpg":3636,"dpg":2332,"MaxGrow":3500,"gift":0,"baobao":1,"fight_obj":0,"hp":487,]),])

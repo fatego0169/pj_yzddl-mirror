@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3189
+IdSerial 11
+Pawns (["01":(["str":12,"magapg":2568,"apg":1272,"dex":54,"mp":80,"spi":19,"cps":47,"spg":1957,"con":30,"level":1,"hitg":1545,"magdpg":2266,"color":0,"MaxGrow":3500,"dpg":1504,"hp":309,"large":10,"life":9951,"mpg":2604,"ownerid":3189,"pettype":22071,"name":"害羞","ele":({10,0,0,0,}),"inte":18,"headc":0,"skills":([]),"dodg":1710,"bind":0,"hpg":3528,"charactor":13840,"fight_obj":0,"baobao":1,]),"03":(["str":10,"magapg":1200,"apg":2328,"dex":19,"mp":150,"spi":49,"cps":50,"spg":1729,"con":29,"level":1,"hitg":1872,"magdpg":1504,"color":0,"MaxGrow":3500,"dpg":2046,"hp":300,"large":10,"life":10957,"mpg":2660,"ownerid":3189,"pettype":22005,"friend":100,"name":"慢性子10骷髅","ele":({10,0,0,0,}),"inte":23,"headc":0,"skills":([]),"dodg":1485,"bind":0,"hpg":3888,"charactor":13805,"fight_obj":0,"baobao":1,]),])

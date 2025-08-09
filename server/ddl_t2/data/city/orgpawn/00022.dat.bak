@@ -1,0 +1,8 @@
+#/inh/user/orgpawn.c
+SaveDatabase ([])
+SaveDbase2 ([])
+IdNumber 22
+Pawns ([1:([]),])
+goods_right ([])
+cashgold_right ([])
+desc_map ([1:([]),])

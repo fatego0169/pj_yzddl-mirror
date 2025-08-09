@@ -1,0 +1,8 @@
+#/inh/user/friend.c
+IdNumber 5461
+Friends ([5465:(/"G-N",0,0,1,100,9004,30,0,0,98,/),5423:(/"",0,0,1,210,9005,66,0,0,98,/),])
+Blacks ([])
+Groups ({0,0,0,0,0,0,0,0,0,0,0,0,})
+Admirers ({})
+BothFriends ({({}),5423,})
+FriendPointlist ({5423,5465,})

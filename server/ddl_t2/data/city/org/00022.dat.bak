@@ -1,0 +1,26 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1566748847,])
+SaveDbase2 (["orgnpcid":(["25027":544139,"25023":544239,"25022":544141,]),])
+Orgid 22
+Orgname "Forever丶皇朝"
+Orgcontent ""
+Masterid 4378
+Mastername "|龍鳴占戈榊〃"
+RankData ([5:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"炮灰","ofichat":0,]),4:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":0,"orgmessage":1,"cannelad":1,"ad":1,"demote":0,"remove":0,"invite":1,"name":"丞相","ofichat":1,]),3:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":0,"invite":1,"name":"太子","ofichat":1,]),2:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":0,"remove":0,"invite":1,"name":"皇后","ofichat":1,]),12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"太监","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"皇帝","ofichat":1,]),])
+Record ([1566740699:(["type":2,"data":({"打个电话的",}),]),1566740693:(["type":2,"data":({"‘’炮",}),]),1566740928:(["type":4,"data":({"我是小钢炮","|龍鳴占戈榊〃","丞相",}),]),1566740684:(["type":2,"data":({"的蝴蝶谷",}),]),1566741169:(["type":4,"data":({"我是小钢炮","|龍鳴占戈榊〃","太子",}),]),1566741167:(["type":4,"data":({"我是小钢炮","|龍鳴占戈榊〃","丞相",}),]),1566741159:(["type":4,"data":({"我是小钢炮","|龍鳴占戈榊〃","炮灰",}),]),1566740907:(["type":1,"data":({"|龍鳴占戈榊〃","我是小钢炮",}),]),])
+Total 8
+adv "朕一曰不死，你们都是太子"
+daily ""
+ishow 1
+openmap 1
+Members (["4382":(["rank":12,"family":220,"race":1,"desc":"","id":"","time":1566661905,"name":"我是小正太","level":46,]),"4378":(["rank":1,"family":221,"race":1,"desc":"","id":"yzddl1","time":1566742154,"name":"我是小钢炮","level":80,]),"4510":(["rank":12,"family":120,"race":1,"desc":"","id":"woshilinfan3","time":1566742105,"name":"不堕之城","level":77,]),"4804":(["rank":12,"family":110,"race":1,"desc":"","id":"zijian458","time":1566742110,"name":"九阴争精丶","level":76,]),"4508":(["rank":12,"family":220,"race":1,"desc":"","id":"","time":1566661905,"name":"蛋蛋仓库","level":46,]),"4409":(["rank":12,"family":210,"race":1,"desc":"","id":"yzddl2","time":1566741815,"name":"我是大帅比","level":65,]),"4788":(["rank":12,"family":220,"race":1,"desc":"","id":"","time":1566661905,"name":"神奈","level":46,]),"5512":(["rank":3,"family":220,"race":1,"desc":"","id":"yzddl5#2","time":1566741285,"name":"|龍鳴占戈榊〃","level":46,]),])
+Joins ([])
+Level 1
+skilllist ({11815,})
+org_npc_map ([25023:(["exp":0,"dayexp":0,"level":1,]),25022:(["exp":0,"dayexp":0,"level":1,]),])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([43781:(["desc":"223","time":1566741790,]),])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([8:(["type":210180,"proctecnpc":21049,"team":2,"score":50,"basecash":15,"accpetnpc":21040,]),7:(["type":210170,"team":2,"score":100,"basecash":15,]),6:(["pk":1,"tasknpc":([25022:1,25021:1,]),"team":2,"score":100,"orgid":17,"orgname":"梦想","type":210160,"reducescore":500,"basecash":25,]),5:(["pk":1,"team":2,"score":100,"orgid":17,"orgname":"梦想","type":210150,"reducescore":500,"basecash":20,]),4:(["pk":1,"itemid":370989,"team":2,"score":100,"orgid":17,"orgname":"梦想","type":210140,"reducescore":500,"basecash":25,]),3:(["type":210130,"tasknpc":([21045:1,21044:1,21157:1,21038:1,]),"team":1,"score":30,"basecash":10,]),2:(["type":210120,"mapid":404,"x":104,"y":65,"team":1,"score":20,"basecash":10,]),1:(["type":210110,"mapid":405,"x":8,"y":148,"itemid":370990,"team":1,"score":20,"basecash":10,]),])

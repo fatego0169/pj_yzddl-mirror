@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 7956
+IdSerial 5
+Pawns (["11":(["bind":0,"idx":33,"check_bind":1,"id":350413,"uid":"-",]),"12":(["bind":0,"idx":40,"check_bind":1,"id":350413,"uid":"-",]),"13":(["bind":0,"idx":39,"check_bind":1,"id":350413,"uid":"-",]),"14":(["idx":22,"=":1,"id":370802,"uid":"-","amount":30,]),"15":(["bind":2,"idx":2,"id":350414,"uid":"-",]),"16":(["bind":2,"idx":3,"id":350414,"uid":"-",]),"10":(["bind":0,"idx":36,"check_bind":1,"id":350414,"uid":"-",]),"01":(["bind":0,"idx":51,"check_bind":1,"id":350413,"uid":"-",]),"02":(["bind":0,"idx":46,"check_bind":1,"id":350413,"uid":"-",]),"03":(["idx":47,"id":370188,"uid":"#142639#","hid":102101,]),"04":(["bind":0,"idx":48,"check_bind":1,"id":350413,"uid":"-",]),"05":(["bind":0,"idx":45,"check_bind":1,"id":350413,"uid":"-",]),"06":(["bind":0,"idx":55,"check_bind":1,"id":350413,"uid":"-",]),])

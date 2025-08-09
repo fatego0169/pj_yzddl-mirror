@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2537
+IdSerial 11
+Pawns (["01":(["str":40,"life":7955,"large":10,"magapg":1176,"mpg":2660,"apg":2184,"dex":30,"ownerid":2537,"feature":([13871:1,]),"mp":86,"friend":91808,"pettype":22079,"name":"初学者猫宝宝","cps":40,"spi":20,"spg":1944,"ele":({0,5,5,0,}),"npctype":0,"inte":20,"fight_group":1,"headc":0,"con":30,"dodg":1530,"skills":(["15003":(/1,0,/),"13871":(/1,0,/),"10501":(/1,0,/),"10901":(/1,0,/),"13679":(/1,0,/),]),"level":1,"bind":1,"hitg":1786,"color":0,"magdpg":1520,"hpg":3420,"charactor":13818,"MaxGrow":3500,"dpg":2376,"gift":0,"baobao":1,"hp":309,]),])

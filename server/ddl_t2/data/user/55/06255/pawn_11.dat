@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6255
+IdSerial 11
+Pawns (["03":(["life":9957,"large":10,"str":10,"magapg":1584,"mpg":2772,"apg":1260,"dex":47,"ownerid":6255,"mp":112,"friend":0,"pettype":22071,"name":"蘑菇冷漠","spg":1767,"cps":36,"spi":36,"ele":({10,0,0,0,}),"inte":17,"headc":0,"con":34,"level":1,"dodg":1836,"skills":(["10103":(/1,0,/),]),"hitg":1350,"bind":0,"color":0,"magdpg":2376,"charactor":13828,"hpg":3564,"dpg":2244,"MaxGrow":3500,"baobao":1,"hp":349,]),])

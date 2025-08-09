@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2074
+IdSerial 1
+Pawns (["22":(["idx":57,"bind":2,"uid":"-","id":350907,]),"11":(["idx":21,"id":350907,"uid":"-",]),"12":(["bind":2,"idx":22,"id":350907,"uid":"-",]),"10":(["bind":2,"idx":20,"id":350906,"uid":"-",]),"05":(["idx":6,"bind":2,"uid":"-","id":350923,]),"04":(["bind":2,"id":350923,"uid":"-",]),"03":(["fronttitle":110142,"product":"永恒の玖酒","last":6099,"backtitle":120011,"QualityLv":12,"idx":12,"mlast":6099,"hid":102001,"bind":1,"EqStrMp":0,"=":2,"check_bind":1,"id":310409,"uid":"#142538#","speed":300,"EqStrLv":0,]),"06":(["bind":2,"idx":17,"id":350909,"uid":"-",]),"02":(["bind":2,"idx":2,"id":320004,"uid":"-","amount":30,]),"01":(["bind":2,"id":320004,"uid":"-","amount":30,]),"09":(["bind":2,"idx":36,"id":350906,"uid":"-",]),"07":(["y":64,"x":37,"z":404,"idx":23,"bind":0,"uid":"-","id":370090,"check_bind":1,]),"08":(["bind":0,"idx":24,"z":403,"x":98,"y":79,"check_bind":1,"id":370090,"uid":"-",]),])

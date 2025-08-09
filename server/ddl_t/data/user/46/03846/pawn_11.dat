@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3846
+IdSerial 11
+Pawns (["01":(["str":30,"magapg":2310,"apg":1200,"dex":27,"mp":153,"spi":36,"cps":11,"spg":1862,"con":39,"level":1,"hitg":1350,"magdpg":2280,"color":0,"MaxGrow":3500,"dpg":1456,"hp":498,"large":10,"life":9951,"mpg":2884,"ownerid":3846,"pettype":22033,"friend":0,"name":"多头蛇宝宝","ele":({0,10,0,0,}),"inte":37,"headc":0,"skills":([]),"dodg":1746,"bind":0,"hpg":3744,"charactor":13834,"fight_obj":0,"baobao":1,]),"02":(["str":33,"magapg":2616,"apg":1080,"dex":45,"nopetevent":0,"mp":99,"spi":25,"cps":16,"spg":1938,"fight_group":1,"con":40,"level":1,"hitg":1395,"magdpg":1552,"color":0,"MaxGrow":3500,"dpg":2068,"hp":511,"large":10,"life":9900,"mpg":3024,"ownerid":3846,"pettype":22053,"friend":922,"name":"梦灵宝宝","ele":({0,0,0,10,}),"sp":30,"inte":21,"headc":0,"skills":([]),"dodg":1926,"bind":0,"hpg":3456,"charactor":13826,"fight_obj":0,"baobao":1,]),])

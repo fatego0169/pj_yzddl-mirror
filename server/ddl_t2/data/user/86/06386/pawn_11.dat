@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6386
+IdSerial 11
+Pawns (["03":(["str":31,"magapg":1080,"apg":2520,"dex":14,"mp":134,"spi":28,"cps":24,"spg":1938,"con":47,"level":1,"hitg":1638,"color":0,"magdpg":2002,"dpg":1488,"MaxGrow":3500,"hp":479,"large":10,"life":9950,"mpg":2688,"ownerid":6386,"friend":0,"pettype":22045,"name":"邪眼宝宝","ele":({0,0,0,10,}),"inte":36,"headc":0,"dodg":1455,"skills":([]),"bind":0,"charactor":13829,"hpg":3744,"baobao":1,"fight_obj":0,]),"01":(["str":42,"magapg":2448,"apg":1212,"exp":201,"dex":30,"mp":114,"spi":18,"cps":37,"spg":1767,"fight_group":1,"con":47,"level":3,"hitg":1350,"color":0,"magdpg":2046,"dpg":1744,"MaxGrow":3500,"gift":2,"hp":490,"large":10,"life":9953,"mpg":3528,"ownerid":6386,"friend":218,"pettype":22042,"name":"宝箱怪宝宝","ele":({0,0,0,10,}),"inte":26,"headc":0,"dodg":1944,"skills":(["10104":(/1,0,/),]),"bind":0,"charactor":13807,"hpg":2604,"baobao":1,"fight_obj":0,]),])

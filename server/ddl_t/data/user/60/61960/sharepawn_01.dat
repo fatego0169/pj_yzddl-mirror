@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 61960
+IdSerial 1
+Pawns (["17":(["idx":3,"last":6047,"uid":"-","id":310501,"hit":15,"mlast":6099,"hp":20,]),"12":(["idx":15,"last":8066,"uid":"-","id":310701,"mlast":8099,"hp":40,"dp":10,]),"11":(["idx":9,"dodge":15,"last":6047,"uid":"-","id":310301,"mlast":6099,"hp":20,]),"04":(["idx":17,"petEgg.petId":22001,"petEgg.timeHatch":120,"petEgg.eggName":"毛毛虫宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":20,"spi":44,"cps":34,"inte":25,"dex":45,"con":12,"name":"毛毛虫宝宝",]),]),"05":(["idx":19,"petEgg.petId":22015,"petEgg.timeHatch":360,"petEgg.eggName":"树人宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":25,"spi":35,"cps":11,"inte":39,"dex":22,"con":48,"name":"树人宝宝",]),]),"06":(["idx":20,"petEgg.petId":22001,"petEgg.timeHatch":120,"petEgg.eggName":"毛毛虫宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":18,"spi":20,"cps":41,"inte":37,"dex":41,"con":23,"name":"毛毛虫宝宝",]),]),])

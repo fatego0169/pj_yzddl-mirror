@@ -1,0 +1,24 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1574494307,])
+SaveDbase2 (["orgnpcid":(["25027":12859567,"25022":12859569,]),])
+Orgid 20
+Orgname "鈤炮么"
+Orgcontent ""
+Masterid 3844
+Mastername "粟丶"
+RankData ([1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"ad":1,"cannelad":1,"orgmessage":1,"demote":1,"name":"会长","invite":1,"remove":1,"ofichat":1,]),12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"ad":0,"cannelad":0,"orgmessage":0,"demote":0,"name":"普通会员","invite":0,"remove":0,"ofichat":0,]),])
+Record ([1563711224:(["type":2,"data":({"大斧头",}),]),1563711201:(["type":2,"data":({"扑街丶魔剑",}),]),1563711196:(["type":2,"data":({"溯丶",}),]),1563711186:(["type":2,"data":({"扑街丶狂战",}),]),1563711168:(["type":2,"data":({"大奶爸",}),]),1563711290:(["type":2,"data":({"扑街丶魔铠",}),]),1563711268:(["type":2,"data":({"扑街丶元素",}),]),1563711252:(["type":2,"data":({"圣言师",}),]),1563711244:(["type":2,"data":({"大咒术师",}),]),])
+Total 1
+adv ""
+daily ""
+deletetime 1574494307
+Members (["3844":(["exp":20,"family":112,"race":1,"time":0,"level":93,"rank":1,"id":"z546669043","desc":"","name":"粟丶",]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([1:(["y":70,"x":29,"mapid":412,"type":210110,"itemid":370990,"score":20,"team":1,"basecash":10,]),2:(["y":54,"x":39,"mapid":404,"type":210120,"score":20,"team":1,"basecash":10,]),3:(["tasknpc":([21040:1,21043:1,21046:1,21038:1,]),"type":210130,"score":30,"team":1,"basecash":10,]),])

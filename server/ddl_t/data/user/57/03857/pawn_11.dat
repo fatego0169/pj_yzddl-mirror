@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3857
+IdSerial 11
+Pawns (["02":(["str":34,"magapg":1744,"apg":1152,"dex":21,"mp":87,"spi":18,"cps":48,"spg":1767,"con":37,"level":1,"hitg":1590,"magdpg":2304,"color":0,"MaxGrow":3500,"dpg":2354,"hp":379,"large":10,"life":8957,"mpg":3052,"ownerid":3857,"pettype":22003,"friend":0,"name":"材料兔","ele":({0,10,0,0,}),"inte":22,"headc":0,"skills":(["10901":(/1,0,/),]),"dodg":1926,"bind":0,"hpg":3636,"charactor":13817,"fight_obj":0,"baobao":1,]),"01":(["str":27,"magapg":1164,"apg":2496,"dex":22,"mp":99,"spi":10,"cps":64,"spg":1908,"con":21,"level":1,"hitg":1824,"magdpg":1632,"color":0,"MaxGrow":3500,"dpg":2332,"hp":219,"large":10,"life":9957,"mpg":3024,"ownerid":3857,"pettype":22011,"friend":0,"name":"石像鬼C","ele":({10,0,0,0,}),"inte":36,"headc":0,"skills":(["10901":(/1,0,/),]),"dodg":1395,"bind":0,"hpg":3600,"charactor":13818,"fight_obj":0,"baobao":1,]),])

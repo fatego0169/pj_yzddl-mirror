@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3670
+IdSerial 11
+Pawns (["01":(["str":49,"large":10,"life":10952,"magapg":1224,"mpg":2884,"apg":2568,"dex":13,"ownerid":3670,"mp":91,"friend":100,"pettype":22005,"name":"倔强骷髅","spi":14,"cps":29,"spg":1938,"ele":({10,0,0,0,}),"inte":28,"headc":0,"con":47,"dodg":1455,"skills":([]),"level":1,"bind":0,"hitg":1674,"color":0,"magdpg":1744,"charactor":13813,"hpg":3492,"dpg":2310,"MaxGrow":3500,"baobao":1,"hp":479,]),])

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4729
+IdSerial 11
+Pawns (["01":(["life":9953,"large":10,"str":44,"magapg":2046,"mpg":2660,"apg":1296,"dex":40,"ownerid":4729,"mp":78,"friend":300,"pettype":22071,"name":"蘑菇宝宝","spg":1890,"cps":18,"spi":11,"ele":({10,0,0,0,}),"inte":25,"headc":0,"con":42,"level":1,"dodg":1748,"skills":(["10104":(/1,0,/),]),"hitg":1485,"bind":0,"color":0,"magdpg":2160,"charactor":13837,"hpg":3852,"dpg":1520,"MaxGrow":3500,"baobao":1,"hp":430,"fight_obj":0,]),])

@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1580209301,])
+SaveDbase2 (["orgnpcid":(["25027":12046234,"25022":12046236,]),])
+Orgid 18
+Orgname "约炮会"
+Orgcontent ""
+Masterid 3848
+Mastername "酥丶"
+RankData ([4:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"三阶会员","ofichat":0,]),3:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"二阶会员","ofichat":0,]),2:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"一阶会员","ofichat":0,]),12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([1563710426:(["type":2,"data":({"BOSS",}),]),1563710681:(["type":2,"data":({"扑街丶元素",}),]),1563116984:(["type":1,"data":({"酥丶","白骨精",}),]),1563710394:(["type":2,"data":({"大斧头",}),]),1563710636:(["type":2,"data":({"扑街丶魔剑",}),]),1580209301:(["type":2,"data":({"倾国倾程",}),]),1580209290:(["type":2,"data":({"倾城青果",}),]),1580209285:(["type":2,"data":({"倾城清歌",}),]),1572448368:(["type":2,"data":({"倾城绝纞",}),]),1563711594:(["type":2,"data":({"宝宝专用",}),]),1563109683:(["type":1,"data":({"酥丶","BOSS",}),]),])
+Total 3
+adv ""
+daily ""
+Members (["2881":(["exp":35,"family":110,"race":1,"time":1565092849,"level":60,"rank":12,"npcexp":35,"desc":"","id":"gl45625803#2","name":"白骨精",]),"3848":(["exp":740,"family":121,"race":1,"time":0,"level":90,"rank":1,"desc":"","id":"a64654535#2","name":"酥丶",]),"3876":(["rank":12,"family":200,"race":1,"desc":"","id":"w64654535","time":1564153502,"name":"supe仓库","level":29,]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([3:(["type":210130,"tasknpc":([21044:1,21045:1,21046:1,21039:1,]),"team":1,"score":30,"basecash":10,]),2:(["type":210120,"mapid":403,"x":79,"y":62,"team":1,"score":20,"basecash":10,]),1:(["type":210110,"mapid":400,"x":330,"y":59,"itemid":370990,"team":1,"score":20,"basecash":10,]),])

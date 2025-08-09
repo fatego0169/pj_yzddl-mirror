@@ -1,0 +1,8 @@
+#/inh/user/friend.c
+IdNumber 7217
+Friends ([7213:(/"随便玩玩IX",0,0,1,110,9010,40,0,0,535,/),7212:(/"随便玩玩IV",0,0,1,220,9007,41,0,0,533,/),])
+Blacks ([])
+Groups ({0,0,0,0,0,0,0,0,0,0,0,0,})
+Admirers ({})
+BothFriends ({({}),7212,})
+FriendPointlist ({7212,7213,})

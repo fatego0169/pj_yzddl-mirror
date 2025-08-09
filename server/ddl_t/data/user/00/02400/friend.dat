@@ -1,0 +1,8 @@
+#/inh/user/friend.c
+IdNumber 2400
+Friends ([2401:(/"naima",0,0,1,100,9004,12,0,0,185,/),2393:(/"翻版了吗？",0,0,1,100,9003,16,0,0,205,/),])
+Blacks ([])
+Groups ({0,0,0,0,0,0,0,0,0,0,0,0,})
+Admirers ({})
+BothFriends ({({}),2401,})
+FriendPointlist ({2393,2401,})

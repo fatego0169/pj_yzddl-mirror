@@ -1,0 +1,5 @@
+#/inh/user/pkdrop.c
+SaveDatabase (["savetime":1553345489,])
+SaveDbase2 ([])
+iOwner 1057
+ItemList ({(["idx":215,"str":5,"dropowner":1029,"con":5,"droptime":1553345489,"EqStrMp":(["str":2,"cps":0,"spi":0,"int":0,"dex":0,"con":2,]),"id":370262,"uid":"-","EqStrLv":2,]),(["str":11,"idx":213,"dropowner":1029,"con":11,"hid":102001,"fronttitle":110111,"droptime":1553345489,"bind":2,"=":2,"id":311107,"uid":"#27616#","QualityLv":9,]),(["idx":206,"dropowner":1029,"magdp":180,"mlast":10099,"bind":2,"droptime":1553345489,"last":7984,"uid":"-","id":310106,"backtitle":120681,"=":1,"QualityLv":8,"dp":270,]),(["droptime":1553345489,"bind":2,"idx":208,"dropowner":1029,"backtitle":120671,"id":310507,"uid":"-","last":4784,"hit":105,"mlast":6099,"hp":140,]),})

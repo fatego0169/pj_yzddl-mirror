@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 1034
+IdSerial 11
+Pawns (["05":(["str":39,"magapg":2232,"apg":1116,"dex":30,"mp":147,"spi":48,"cps":10,"spg":1824,"con":31,"level":1,"hitg":1455,"magdpg":2288,"color":0,"MaxGrow":3500,"dpg":1648,"hp":318,"large":10,"life":8952,"mpg":2800,"ownerid":1034,"pettype":22001,"friend":1100,"name":"毛毛虫宝宝","ele":({0,0,0,10,}),"inte":22,"headc":0,"skills":([]),"dodg":1908,"bind":1,"hpg":3348,"charactor":13836,"fight_obj":0,"baobao":1,]),])

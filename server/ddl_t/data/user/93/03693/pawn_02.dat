@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3693
+IdSerial 2
+Pawns (["07":(["bind":0,"idx":7,"last":10099,"uid":"-","id":370372,"check_bind":1,"magdp":180,"mlast":10099,"dp":120,]),"06":(["bind":0,"idx":37,"last":10099,"uid":"-","id":370372,"check_bind":1,"magdp":180,"mlast":10099,"dp":120,]),"05":(["bind":0,"idx":25,"last":10099,"uid":"-","id":370370,"check_bind":1,"magdp":120,"mlast":10099,"dp":80,]),"04":(["bind":0,"idx":23,"last":10099,"uid":"-","id":370363,"check_bind":1,"magdp":100,"mlast":10099,"dp":150,]),"03":(["bind":0,"idx":6,"last":10099,"uid":"-","id":370361,"check_bind":1,"magdp":60,"mlast":10099,"dp":90,]),"02":(["bind":0,"idx":7,"last":10099,"uid":"-","id":370359,"check_bind":1,"magdp":20,"mlast":10099,"dp":30,]),"01":(["bind":0,"idx":22,"last":10099,"uid":"-","id":370352,"check_bind":1,"mlast":10099,"magap":120,"dp":30,]),])

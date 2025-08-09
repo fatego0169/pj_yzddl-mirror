@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6506
+IdSerial 2
+Pawns (["23":(["idx":39,"bind":2,"uid":"-","id":370992,"=":1,"amount":2,]),"20":(["idx":18,"uid":"-","id":370169,]),"19":(["idx":20,"uid":"-","id":370173,]),"18":(["idx":19,"uid":"-","id":370169,]),"16":(["idx":33,"petEgg.petId":22013,"petEgg.timeHatch":240,"petEgg.eggName":"野猪人宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":39,"spi":46,"cps":27,"inte":22,"dex":20,"con":26,"name":"野猪人宝宝",]),]),"15":(["idx":34,"petEgg.petId":22013,"petEgg.timeHatch":240,"petEgg.eggName":"野猪人宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":16,"spi":39,"cps":17,"inte":20,"dex":61,"con":27,"name":"野猪人宝宝",]),]),"08":(["idx":12,"id":370170,"uid":"-",]),"07":(["idx":16,"uid":"-","id":370129,]),"05":(["idx":13,"=":3,"id":370119,"uid":"#70747#","hid":102101,]),])

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4405
+IdSerial 1
+Pawns (["11":(["id":370640,"uid":"-","amount":20,]),"10":(["id":370381,"uid":"-",]),"01":(["id":370035,"uid":"-","amount":26,]),"02":(["id":370079,"uid":"-",]),"03":(["=":3,"id":370119,"uid":"#469#","hid":102101,]),"04":(["id":370640,"uid":"-","amount":20,]),"05":(["bind":2,"=":1,"id":380235,"uid":"-","amount":1,"strBind":1,]),"06":(["magdp":56,"fmcolor":1,"fronttitle":110101,"bind":0,"fmquality":5,"EqStrMp":0,"=":1,"check_bind":1,"backtitle":120031,"id":401602,"uid":"-","QualityLv":5,"dp":112,"EqStrLv":0,]),"09":(["bind":2,"id":370556,"uid":"-",]),])

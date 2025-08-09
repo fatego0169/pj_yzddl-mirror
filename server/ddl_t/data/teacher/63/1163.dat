@@ -1,0 +1,5 @@
+#/inh/std/teacher.c
+SaveDatabase (["savetime":1551372001,])
+SaveDbase2 ([])
+Owner 1163
+Student ([1123:(["sex":2,"race":1,"name":"暮色烟雨","time":1551108541,"job":221,"level":80,]),1084:(["sex":2,"race":1,"time":1551372001,"name":"似梦","job":120,"level":70,]),1063:(["sex":1,"race":1,"time":1551108268,"name":"暮色清风","job":122,"level":80,]),1182:(["sex":2,"race":1,"name":"简单点","time":1551108468,"job":112,"level":80,]),])

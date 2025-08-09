@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2694
+IdSerial 1
+Pawns (["20":(["idx":14,"bind":2,"uid":"-","id":320009,"amount":30,]),"21":(["idx":17,"id":370035,"uid":"-","amount":30,]),"19":(["idx":16,"bind":2,"uid":"-","id":320004,"amount":30,]),"02":(["idx":38,"petEgg.petId":22071,"petEgg.timeHatch":180,"petEgg.eggName":"蘑菇宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":28,"spi":49,"cps":34,"inte":15,"dex":14,"con":40,"name":"蘑菇宝宝",]),]),"01":(["idx":97,"uid":"-","id":370173,]),"22":(["idx":18,"bind":2,"uid":"-","id":320031,"amount":30,]),])

@@ -1,0 +1,7 @@
+#/quest/topboard.c
+SaveDatabase (["savetime":1610035232,])
+SaveDbase2 ([])
+historylevellist ({(["exp":0,"name":"小法师","number":8544,"level":1,]),(["exp":0,"name":"Game_03","level":1,"number":8545,]),([]),([]),([]),([]),([]),([]),([]),([]),})
+currentlevellist ({(["exp":0,"name":"小法师","level":1,"number":8544,]),(["exp":0,"name":"Game_03","number":8545,"level":1,]),([]),([]),([]),([]),([]),([]),([]),([]),})
+historycashlist ({([]),([]),([]),([]),([]),([]),([]),([]),([]),([]),})
+currentcashlist ({([]),([]),([]),([]),([]),([]),([]),([]),([]),([]),([]),([]),([]),([]),([]),([]),(["cash":0,"name":"小法师","number":8544,]),([]),(["cash":0,"name":"Game_03","number":8545,]),([]),})

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3934
+IdSerial 11
+Pawns (["01":(["life":9804,"large":10,"str":31,"magapg":2496,"mpg":2912,"apg":1212,"exp":8080,"dex":46,"ownerid":3934,"mp":409,"friend":200,"pettype":22071,"name":"盾猛","spg":2052,"cps":47,"spi":52,"ele":({10,0,0,0,}),"inte":91,"fight_group":1,"headc":0,"con":89,"level":17,"dodg":1818,"skills":([]),"hitg":1425,"bind":0,"color":0,"magdpg":2178,"petquest":({8,({2,22004,}),8,({2,22004,}),({2,22004,}),({2,22004,}),({1,330009,}),({2,22004,}),({1,330009,}),({2,22004,}),}),"charactor":13840,"hpg":3744,"dpg":1568,"MaxGrow":3500,"gift":0,"baobao":1,"hp":1059,"fight_obj":0,]),])

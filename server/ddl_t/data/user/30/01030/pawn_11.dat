@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 1030
+IdSerial 11
+Pawns (["01":(["str":39,"large":10,"life":10953,"magapg":2090,"mpg":2688,"apg":1104,"dex":33,"ownerid":1030,"mp":118,"friend":300,"pettype":22005,"name":"变异斯克里登战士宝宝","spi":38,"cps":17,"spg":1710,"ele":({10,0,0,0,}),"inte":18,"headc":8165153,"con":35,"dodg":1995,"skills":(["10102":(/1,0,/),]),"level":1,"bind":0,"hitg":1575,"color":0,"magdpg":2448,"charactor":13837,"hpg":3240,"dpg":1600,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":358,]),])

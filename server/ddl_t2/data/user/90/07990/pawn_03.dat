@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 7990
+IdSerial 3
+Pawns (["10":(["bind":2,"usetime":2,"uid":"#139200#","id":380204,"=":4,"hid":102101,]),"09":(["bind":2,"usetime":3,"uid":"#139201#","id":380204,"=":4,"hid":102101,]),"08":(["uid":"-","id":370994,"=":1,"amount":1,]),"07":(["petEgg.petId":22071,"petEgg.timeHatch":120,"petEgg.eggName":"蘑菇宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":51,"spi":35,"cps":22,"inte":33,"dex":27,"con":12,"name":"蘑菇宝宝",]),]),"06":(["uid":"-","id":370121,"amount":5,]),"05":(["y":23,"x":87,"z":404,"idx":20,"bind":0,"uid":"-","id":370090,"check_bind":1,]),"04":(["uid":"-","id":360002,"amount":1,]),"03":(["dodge":30,"uid":"#139211#","id":343055,"=":2,"hid":102101,"amount":1,"init":8,]),"02":(["dodge":30,"uid":"#139215#","id":343050,"=":2,"hid":102101,"amount":1,"init":8,]),"01":(["dodge":30,"uid":"#139220#","id":343038,"=":2,"hid":102101,"amount":1,"init":8,]),])

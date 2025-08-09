@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Root>
+    <Image Name="settings" File="settings/back.png" />
+    <Image Name="settings2" File="settings/back2.png" />
+    <Group Name="screen">
+        <Image File="settings/screen.normal.bmp" ColorKey="#FF00FF" For="normal;mouseover;disabled;" />
+        <Image File="settings/screen.checked.bmp" ColorKey="#FF00FF" For="sunken;checked;" />
+    </Group>
+    <Group Name="checkbox">
+        <Image File="settings/checked.png" For="checked;" />
+    </Group>
+    <Group Name="slider">
+        <Image File="settings/slider.png" Bounds="0,0,18,18" For="normal;" />
+        <Image File="settings/slider.png" Bounds="18,0,18,18" For="mouseover;" />
+        <Image File="settings/slider.png" Bounds="36,0,18,18" For="sunken;" />
+        <Image File="settings/slider.png" Bounds="54,0,18,18" For="disabled;" />
+    </Group>
+    <Group Name="proxy">
+        <Image File="settings/proxy.normal.bmp" ColorKey="#FF00FF" For="normal;mouseover;disabled;" />
+        <Image File="settings/proxy.checked.bmp" ColorKey="#FF00FF" For="sunken;checked;" />
+    </Group>
+    <CombinedImage Name="list" Dir="vertical">
+        <Image File="settings/list.back.1.bmp" ColorKey="#FF00FF" />
+        <Image File="settings/list.back.2.bmp" ColorKey="#FF00FF" />
+        <Image File="settings/list.back.3.bmp" ColorKey="#FF00FF" />
+    </CombinedImage>
+    <Group Name="arrow">
+        <Image File="settings/arrow.normal.bmp" ColorKey="#FF00FF" For="normal;" />
+        <Image File="settings/arrow.hover.bmp" ColorKey="#FF00FF" For="mouseover;" />
+        <Image File="settings/arrow.sunken.bmp" ColorKey="#FF00FF" For="sunken;" />
+        <Image File="settings/arrow.disabled.bmp" ColorKey="#FF00FF" For="disabled;" />
+    </Group>
+    <Group Name="close2">
+        <Image File="settings/close2.png" Bounds="0,0,22,22" For="normal;" />
+        <Image File="settings/close2.png" Bounds="22,0,22,22" For="mouseover;" />
+        <Image File="settings/close2.png" Bounds="44,0,22,22" For="sunken;" />
+        <Image File="settings/close2.png" Bounds="66,0,22,22" For="disabled;" />
+    </Group>
+    <Group Name="button4">
+        <Image File="settings/button4.png" Bounds="0,0,66,66" For="normal;" />
+        <Image File="settings/button4.png" Bounds="66,0,66,66" For="mouseover;" />
+        <Image File="settings/button4.png" Bounds="132,0,66,66" For="sunken;" />
+        <Image File="settings/button4.png" Bounds="198,0,66,66" For="disabled;" />
+    </Group>
+</Root>

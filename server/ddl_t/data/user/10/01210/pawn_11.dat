@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 1210
+IdSerial 11
+Pawns (["02":(["str":15,"magapg":1308,"apg":2304,"dex":17,"mp":152,"spi":38,"cps":30,"spg":1805,"con":45,"level":1,"hitg":1764,"magdpg":1664,"color":0,"MaxGrow":3500,"dpg":2024,"hp":460,"large":10,"life":9959,"mpg":2548,"ownerid":1210,"pettype":22022,"friend":1500,"name":"雪怪宝宝","ele":({0,10,0,0,}),"inte":35,"headc":0,"skills":(["10702":(/1,0,/),]),"dodg":1620,"bind":0,"hpg":3816,"charactor":13813,"fight_obj":0,"baobao":1,]),"03":(["str":30,"magapg":1080,"apg":2520,"dex":22,"mp":132,"spi":30,"cps":18,"spg":1786,"con":47,"level":1,"hitg":1620,"magdpg":2046,"color":0,"MaxGrow":3500,"dpg":1696,"hp":478,"large":10,"life":7953,"mpg":2772,"ownerid":1210,"pettype":22024,"friend":700,"name":"战斗铠甲","ele":({0,0,0,10,}),"inte":33,"headc":0,"skills":([]),"dodg":1410,"bind":0,"hpg":3276,"charactor":13812,"fight_obj":0,"baobao":1,]),])

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6326
+IdSerial 5
+Pawns (["10":(["addfronttitle":({110063,110073,}),"idx":217,"magdp":67,"mlast":10099,"bind":2,"EqStrMp":(["magdp":45,"dp":85,]),"=":1,"id":390007,"uid":"-","last":8951,"QualityLv":6,"dp":135,"EqStrLv":4,]),"08":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"07":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"06":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"05":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"04":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"03":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"02":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"01":(["bind":2,"id":350413,"uid":"-",]),"09":(["idx":216,"magdp":80,"mlast":8099,"fronttitle":110371,"bind":2,"ap":240,"=":0,"backtitle":120721,"id":311307,"uid":"-","last":8099,"QualityLv":8,]),])

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4727
+IdSerial 11
+Pawns (["01":(["str":15,"magapg":2200,"apg":1152,"dex":18,"mp":147,"spi":47,"cps":57,"spg":1782,"con":20,"level":1,"hitg":1470,"magdpg":2496,"color":0,"MaxGrow":3500,"dpg":1488,"hp":210,"large":10,"life":10956,"mpg":2884,"ownerid":4727,"pettype":22005,"friend":600,"name":"斯克里登战士宝宝","ele":({10,0,0,0,}),"inte":23,"headc":0,"skills":([]),"dodg":1919,"bind":0,"hpg":3780,"charactor":13837,"fight_obj":0,"baobao":1,]),])

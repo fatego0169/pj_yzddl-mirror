@@ -1,0 +1,6 @@
+#/inh/std/teacher.c
+SaveDatabase (["savetime":1591280014,])
+SaveDbase2 ([])
+Owner 3843
+iMonth 5
+Student ([4164:(["bonus":301,"gold":6030,"race":1,"time":1560786550,"level":56,"sex":2,"less":301,"name":"小宝宝","dot":10,"job":120,]),4163:(["bonus":163,"gold":3276,"race":1,"time":1561465662,"level":56,"sex":1,"less":163,"dot":16,"name":"猪宝宝","job":210,]),4160:(["bonus":738,"gold":14760,"race":1,"time":1561434223,"level":56,"sex":1,"less":738,"dot":0,"name":"亨宝宝","job":220,]),4161:(["bonus":32,"gold":640,"race":1,"time":1561532069,"level":55,"sex":1,"less":32,"dot":0,"name":"黄宝宝","job":120,]),4158:(["bonus":10772,"gold":215445,"race":1,"time":1561304486,"level":34,"sex":1,"less":10772,"dot":5,"name":"菊宝宝","job":100,]),])

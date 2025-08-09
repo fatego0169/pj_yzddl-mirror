@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3376
+IdSerial 11
+Pawns (["07":(["str":40,"large":10,"life":8958,"magapg":1288,"mpg":2790,"apg":2548,"dex":30,"ownerid":3376,"mp":86,"friend":500,"pettype":22017,"name":"剑齿虎","spg":1980,"spi":20,"cps":40,"ele":({0,5,5,0,}),"npctype":0,"inte":20,"headc":0,"con":30,"dodg":1472,"skills":(["10701":(/1,0,/),"10901":(/1,0,/),]),"level":1,"bind":1,"hitg":2288,"color":0,"magdpg":1746,"hpg":3800,"charactor":13823,"MaxGrow":3500,"dpg":2256,"gift":0,"baobao":1,"fight_obj":0,"hp":310,]),"03":(["str":17,"large":10,"life":9953,"magapg":1284,"mpg":2576,"apg":1520,"dex":56,"ownerid":3376,"mp":106,"friend":100,"pettype":22011,"name":"石像鬼快乐","spi":12,"cps":20,"spg":1656,"ele":({10,0,0,0,}),"inte":38,"headc":0,"con":37,"dodg":1881,"skills":([]),"level":1,"bind":0,"hitg":1605,"color":0,"magdpg":2046,"charactor":13822,"hpg":3456,"dpg":2280,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":379,]),])

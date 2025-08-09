@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3367
+IdSerial 11
+Pawns (["08":(["str":17,"large":10,"life":9950,"magapg":1308,"mpg":2800,"apg":2184,"dex":33,"ownerid":3367,"mp":157,"friend":100,"pettype":22071,"name":"顽皮蘑菇街","spi":31,"cps":15,"spg":1692,"ele":({10,0,0,0,}),"inte":44,"headc":0,"con":40,"dodg":1575,"skills":([]),"level":1,"bind":0,"hitg":1995,"color":0,"magdpg":1712,"charactor":13830,"hpg":3780,"dpg":2310,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":410,]),"07":(["str":40,"life":8959,"large":10,"magapg":1316,"mpg":3120,"apg":2632,"dex":30,"ownerid":3367,"mp":87,"friend":600,"pettype":22017,"name":"剑齿虎","cps":40,"spi":20,"spg":2100,"ele":({0,5,5,0,}),"npctype":0,"inte":20,"headc":0,"con":30,"dodg":1728,"skills":(["10701":(/1,0,/),"10901":(/1,0,/),]),"level":1,"bind":1,"hitg":2178,"color":0,"magdpg":1764,"hpg":3838,"charactor":13823,"MaxGrow":3500,"dpg":2520,"gift":0,"baobao":1,"fight_obj":0,"hp":310,]),])

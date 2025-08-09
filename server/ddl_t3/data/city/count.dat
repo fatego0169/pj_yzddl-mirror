@@ -1,0 +1,15 @@
+#/sys/sys/count.cpp
+SaveDatabase (["dragon3":1,"dragon1":1,"dragon2":1,"savetime":1610078400,"twins_kill_day":92,"eleboss":({370198,370201,}),"twins":1,"doom_drg_kill_day":87,"doom_drg":1,])
+SaveDbase2 (["itemprice2":([]),"AFO":(["CheckPoint":369,]),"NewYear":(["Item380027":10,"Item380028":7,"Item350427":11,"Item350413":6,"Item350417":20,"Exp":250000,"Item370801":8,"Pet22074":1,"Item370804":5,"Item380248":1,"Item370840":1,"Money0":250000,"Money2":60000,"Item380031":3,"Item380030":4,]),"SPRING_JOY":(["Team":({({14,2,1,2600,"åº—é“º",}),}),"TPrize":([2600:1,]),"Single":({({1,2600,"åº—é“º",}),}),"SPrize":([2600:1,]),]),"MCDrop":(["date":328,"talk":6,]),])
+iDay 194
+DayData (["10023_3":1,"10030_10":1,"10014_1":1,"10010_1":1,"10032_0":1,])
+IncomeName ({"sell",})
+UseName ({"buy",})
+CommandName ({"LOGIN","key","set","quest","tips","check","£­£­","go2map","go","jump","goto","look","talk","family","call","clone","desc","use","petEgg","shop","summon","piccheck","ptychk","give","who","kill","createpet","pet","gmset","move","ÎÞÐ§","say","petmix","pettalk","buyitem","drop","sethair","party","createpetegg","award","reboot","team","war","info","quitwar","update","use2","logindelete","gift","spmoney","list","buy","sell","spacemove","eat","recover","shelter","tell","inv","tt","quit","remove","learn","pawn","teacher","vipset","getspecial","exchange","hp","chat","friend","teamuse","sharepawn","petpawn","title","lock","petitem","rune","make3","make4","divideitem","RELOGIN","make2","commission","store","changemoney","org",})
+FamilyCount ([])
+EquipCount ([])
+SceneTask ([])
+Pet ([])
+Couple ([360003:1,360002:6,0:34370,])
+Couple2 (["day":8,])
+Parliament ([0:34371,1:0,])

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 7677
+IdSerial 5
+Pawns (["21":(["idx":213,"con":11,"hid":102101,"fronttitle":110042,"int":11,"=":2,"id":311108,"uid":"#93574#","QualityLv":9,]),"20":(["str":15,"idx":214,"con":15,"hid":102101,"fronttitle":110041,"bind":2,"=":3,"id":310909,"uid":"#124268#","QualityLv":11,]),"19":(["idx":9,"mlast":6099,"hid":102101,"fronttitle":110331,"bind":2,"last":6099,"uid":"#93173#","id":310409,"=":3,"QualityLv":11,"speed":302,]),"05":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"03":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"02":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"01":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"22":(["bind":2,"str":12,"idx":28,"=":2,"backtitle":120211,"id":311007,"uid":"#127412#","dex":12,"QualityLv":10,"hid":102101,"fronttitle":110042,]),"04":(["bind":2,"idx":5,"id":350414,"uid":"-",]),])

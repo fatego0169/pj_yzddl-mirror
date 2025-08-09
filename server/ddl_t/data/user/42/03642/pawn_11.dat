@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3642
+IdSerial 11
+Pawns (["01":(["str":284,"life":6680,"large":10,"magapg":1176,"mpg":2748,"apg":2448,"exp":314576,"dex":91,"ownerid":3642,"feature":([13871:2,]),"petTrainOwner":3642,"hpg+":20,"nopetevent":0,"mp":749,"mpg+":60,"friend":113121,"pettype":22079,"name":"咒术小猫","petTrainTD":135,"cps":223,"spi":81,"spg":1800,"ele":({0,5,5,0,}),"npctype":0,"inte":81,"sp":17,"fight_group":1,"headc":0,"con":91,"dodg":1425,"skills":(["11104":(/1,111,/),"15003":(/1,0,/),"13871":(/2,0,/),"10501":(/1,0,/),"10901":(/1,0,/),"13679":(/1,0,/),]),"level":62,"bind":1,"hitg":1919,"color":0,"magdpg":1520,"hpg":3512,"charactor":13818,"MaxGrow":3500,"dpg":2156,"gift":0,"petTrainCount":4,"baobao":1,"fight_obj":0,"hp":1504,]),])

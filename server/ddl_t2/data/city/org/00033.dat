@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1596893514,])
+SaveDbase2 ([])
+Orgid 33
+Orgname "自由自在"
+Orgcontent ""
+Masterid 8188
+Mastername "随便玩玩IX"
+RankData ([12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([1596772534:(["type":1,"data":({"水君①","炎帝公①",}),]),1596509492:(["type":1,"data":({"小智①","比丘①",}),]),1596772527:(["type":1,"data":({"水君①","急冻鸟①",}),]),1596772521:(["type":1,"data":({"水君①","闪电鸟①",}),]),1596772491:(["type":1,"data":({"小茂①","水君①",}),]),])
+Total 15
+adv ""
+daily ""
+Members (["8189":(["rank":12,"family":200,"race":1,"desc":"","id":"jiajie0#3","time":1596893479,"name":"炎帝公①","level":31,]),"8187":(["rank":12,"family":200,"race":1,"desc":"","id":"jiajie2#2","time":1596893484,"name":"闪电鸟①","level":31,]),"8188":(["rank":1,"family":200,"race":1,"desc":"","id":"jiajie3#2","time":1596893481,"name":"水君①","level":31,]),"8148":(["rank":12,"family":120,"race":1,"desc":"","id":"jiajie1#2","time":1596768881,"name":"比丘①","level":42,]),"8162":(["rank":12,"family":200,"race":1,"desc":"","id":"a562626631","time":1596764424,"name":"妙蛙种子①","level":27,]),"8163":(["rank":12,"family":200,"race":1,"desc":"","id":"a154459972","time":1596764590,"name":"小火龙①","level":27,]),"8164":(["rank":12,"family":200,"race":1,"desc":"","id":"xiaojiejie","time":1596763474,"name":"杰尼龟①","level":27,]),"8165":(["rank":12,"family":200,"race":1,"desc":"","id":"xiaochaochao","time":1596772514,"name":"小茂①","level":27,]),"8166":(["rank":12,"family":200,"race":1,"desc":"","id":"khuangjuan","time":1596893514,"name":"鲤鱼龙①","level":28,]),"8147":(["rank":12,"family":220,"race":1,"desc":"","id":"jiajie0#2","time":1596768873,"name":"皮卡丘①","level":42,]),"8149":(["rank":12,"family":110,"race":1,"desc":"","id":"jiajie2","time":1596768878,"name":"雷超①","level":42,]),"7213":(["rank":12,"family":110,"race":1,"desc":"","id":"jiajie1","time":1596646369,"name":"随便玩玩IX","level":41,]),"8190":(["rank":12,"family":200,"race":1,"desc":"","id":"jiajie1#3","time":1596893475,"name":"急冻鸟①","level":31,]),"8155":(["rank":12,"family":220,"race":1,"desc":"","id":"jiajie3","time":1596768875,"name":"小智①","level":40,]),"7217":(["rank":12,"family":120,"race":1,"desc":"","id":"a285292040","time":1596646350,"name":"求其玩玩","level":41,]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([])

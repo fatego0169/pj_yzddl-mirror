@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 7932
+IdSerial 2
+Pawns (["02":(["fmcolor":1,"fronttitle":110171,"bind":0,"fmquality":6,"dodge":101,"EqStrMp":0,"uid":"-","id":400304,"backtitle":120061,"check_bind":1,"=":1,"QualityLv":6,"EqStrLv":0,"hp":135,]),"01":(["petEgg.petId":22023,"bind":2,"petEgg.timeHatch":240,"petEgg.eggName":"绑定的狮鹫宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["bind":1,"str":52,"spi":19,"cps":32,"inte":29,"dex":16,"con":32,"name":"狮鹫宝宝",]),]),])

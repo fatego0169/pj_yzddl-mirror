@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 7912
+IdSerial 11
+Pawns (["01":(["str":40,"magapg":1330,"apg":2632,"dex":30,"mp":87,"cps":40,"spi":20,"spg":2040,"npctype":0,"con":30,"level":1,"hitg":2178,"magdpg":1944,"color":0,"gift":0,"dpg":2280,"MaxGrow":3500,"hp":310,"life":8953,"large":10,"mpg":3090,"ownerid":7912,"pettype":22017,"friend":4100,"name":"剑齿虎","ele":({0,5,5,0,}),"inte":20,"headc":0,"skills":(["10901":(/1,0,/),"10701":(/1,0,/),]),"dodg":1440,"bind":1,"charactor":13823,"hpg":4028,"fight_obj":0,"baobao":1,]),"02":(["str":13,"magapg":2568,"apg":1284,"dex":47,"mp":110,"spi":39,"cps":23,"spg":2033,"con":46,"level":1,"hitg":1425,"magdpg":2178,"color":0,"MaxGrow":3500,"dpg":1664,"hp":467,"large":10,"life":7955,"mpg":3492,"ownerid":7912,"pettype":22043,"friend":1100,"name":"欧格宝宝","ele":({0,0,10,0,}),"inte":12,"headc":0,"skills":(["10701":(/1,0,/),]),"dodg":1764,"bind":0,"hpg":2884,"charactor":13807,"fight_obj":0,"baobao":1,]),])

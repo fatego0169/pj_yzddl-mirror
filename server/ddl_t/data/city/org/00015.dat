@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1603551489,])
+SaveDbase2 ([])
+Orgid 15
+Orgname "逆光飞行"
+Orgcontent ""
+Masterid 3358
+Mastername "月牙湾"
+RankData ([1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"ad":1,"cannelad":1,"orgmessage":1,"demote":1,"name":"会长","invite":1,"remove":1,"ofichat":1,]),12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"ad":0,"cannelad":0,"orgmessage":0,"demote":0,"name":"普通会员","invite":0,"remove":0,"ofichat":0,]),2:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":1,"ad":0,"cannelad":0,"orgmessage":0,"demote":0,"name":"一阶会员","invite":0,"remove":0,"ofichat":0,]),])
+Record ([1555327225:(["type":1,"data":({"月牙湾","法魔小喜力",}),]),1555761907:(["type":4,"data":({"月牙湾","哈哈法师","一阶会员",}),]),1555761911:(["type":4,"data":({"月牙湾","no2","一阶会员",}),]),1555327206:(["type":1,"data":({"月牙湾","体会",}),]),1555761889:(["type":4,"data":({"月牙湾","寒枪","一阶会员",}),]),1555761894:(["type":4,"data":({"月牙湾","体会","一阶会员",}),]),1555761903:(["type":4,"data":({"月牙湾","no1","一阶会员",}),]),1555761872:(["type":4,"data":({"月牙湾","法魔小喜力","一阶会员",}),]),1555761880:(["type":4,"data":({"月牙湾","风花雪月","一阶会员",}),]),1555327168:(["type":1,"data":({"月牙湾","晴空ABC",}),]),1555327143:(["type":1,"data":({"月牙湾","逆光飞翔",}),]),1555761833:(["type":4,"data":({"月牙湾","晴空ABC","一阶会员",}),]),1555761781:(["type":4,"data":({"月牙湾","逆光飞翔","一阶会员",}),]),1555761766:(["type":4,"data":({"月牙湾","冷若冰霜","一阶会员",}),]),])
+Total 14
+adv ""
+daily ""
+Members (["3392":(["rank":2,"family":220,"id":"gph2003","desc":"","race":1,"name":"寒枪","time":1603551489,"level":55,]),"2064":(["rank":2,"family":110,"id":"ddx2004","desc":"","race":1,"name":"法魔小喜力","time":1603551489,"level":69,]),"1768":(["rank":2,"family":110,"id":"ddx2002","desc":"","race":1,"name":"体会","time":1603551489,"level":69,]),"3413":(["rank":12,"family":210,"id":"gph2004","desc":"","race":1,"name":"小风","time":0,"level":54,]),"3414":(["rank":12,"family":210,"id":"gph2005","desc":"","race":1,"name":"逆水寒","time":0,"level":54,]),"3699":(["rank":2,"family":210,"id":"dhy2002","desc":"","race":1,"name":"no2","time":1603533292,"level":42,]),"3775":(["rank":2,"family":110,"id":"dhx2005","desc":"","race":1,"name":"哈哈法师","time":1603533804,"level":42,]),"3771":(["rank":2,"family":120,"id":"dhy2003","desc":"","race":1,"name":"冷若冰霜","time":1603533695,"level":42,]),"3772":(["rank":2,"family":110,"id":"dhy2004","desc":"","race":1,"name":"风花雪月","time":1603533607,"level":42,]),"1543":(["rank":2,"family":210,"id":"ddx2001","desc":"","race":1,"name":"晴空ABC","time":0,"level":69,]),"3681":(["rank":2,"family":220,"id":"dhy2001","desc":"","race":1,"name":"no1","time":1603532777,"level":43,]),"2074":(["rank":2,"family":210,"id":"ddx2005","desc":"","race":1,"name":"逆光飞翔","time":1603551489,"level":69,]),"3358":(["rank":1,"family":120,"id":"gph2001","desc":"","race":1,"name":"月牙湾","time":1603551489,"level":56,]),"3359":(["rank":12,"family":220,"id":"gph2002","desc":"","race":1,"name":"等你下课","time":0,"level":54,]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([])

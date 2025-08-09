@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 68711
+IdSerial 1
+Pawns (["03":(["idx":23,"id":370001,"uid":"-","amount":2,]),"05":(["uid":"-","id":370802,"=":1,"amount":30,]),"06":(["idx":23,"uid":"-","id":370802,"=":1,"amount":30,]),])

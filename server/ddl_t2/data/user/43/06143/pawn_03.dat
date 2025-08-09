@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6143
+IdSerial 3
+Pawns (["22":(["idx":18,"fmcolor":1,"fronttitle":110251,"bind":0,"fmquality":7,"dodge":118,"EqStrMp":0,"uid":"-","id":400305,"backtitle":120591,"check_bind":1,"=":1,"QualityLv":7,"EqStrLv":0,"hp":157,]),"05":(["magdp":151,"hid":102101,"fmcolor":3,"fronttitle":110361,"fmquality":11,"EqStrMp":0,"uid":"#45027#","id":401609,"backtitle":0,"=":3,"QualityLv":11,"EqStrLv":0,"dp":302,]),"04":(["magdp":151,"hid":102101,"fmcolor":3,"fronttitle":110101,"fmquality":11,"mp":605,"EqStrMp":0,"=":3,"backtitle":0,"id":400609,"uid":"#45455#","QualityLv":11,"EqStrLv":0,]),"03":(["idx":29,"hit":226,"hid":102101,"fmcolor":3,"fronttitle":110081,"fmquality":11,"EqStrMp":0,"=":3,"backtitle":0,"id":400509,"uid":"#44254#","QualityLv":11,"hp":302,"EqStrLv":0,]),])

@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1575209614,])
+SaveDbase2 ([])
+Orgid 13
+Orgname "VONGOLA"
+Orgcontent ""
+Masterid 3142
+Mastername "沢田纲吉"
+RankData ([5:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":0,"invite":1,"name":"門外顧問","ofichat":1,]),4:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"霧の守護者","ofichat":1,]),3:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"嵐の守護者","ofichat":1,]),2:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"雲の守護者","ofichat":1,]),12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"彭格列Ⅰ世","ofichat":1,]),])
+Record ([1551727588:(["type":4,"data":({"沢田纲吉","库洛姆·髑髅","霧の守護者",}),]),1551727583:(["type":4,"data":({"沢田纲吉","狱寺隼人","嵐の守護者",}),]),1551727581:(["type":4,"data":({"沢田纲吉","狱寺隼人","霧の守護者",}),]),1551727576:(["type":4,"data":({"沢田纲吉","云雀恭弥","雲の守護者",}),]),1551727574:(["type":4,"data":({"沢田纲吉","云雀恭弥","嵐の守護者",}),]),1551727571:(["type":4,"data":({"沢田纲吉","云雀恭弥","霧の守護者",}),]),1575209614:(["type":2,"data":({"山本武",}),]),1560506495:(["type":2,"data":({"琥珀",}),]),1553594968:(["type":2,"data":({"蕾米娅",}),]),1560508746:(["type":2,"data":({"龙鸣の战神",}),]),1575208249:(["type":2,"data":({"云雀恭弥",}),]),1551727670:(["type":4,"data":({"沢田纲吉","龙鸣の战神","門外顧問",}),]),1575208233:(["type":2,"data":({"深藏丶blue",}),]),1575208228:(["type":2,"data":({"库洛姆·髑髅",}),]),1575208224:(["type":2,"data":({"狱寺隼人",}),]),])
+Total 2
+adv ""
+daily ""
+Members (["3474":(["rank":12,"family":100,"race":1,"desc":"","id":"reborn6","time":1551727215,"name":"试验","level":11,]),"3142":(["rank":1,"family":200,"race":1,"desc":"","id":"reborn","time":1575039566,"name":"沢田纲吉","level":34,]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([])

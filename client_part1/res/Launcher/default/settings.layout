@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Form Background="settings">
+    <Control Name="ctrl_back2" Flags="invisible;" Background="settings2" />
+    <TabControl Name="tabc_settings" Bounds="8,32,362,305">
+        <Tab>
+            <Button Name="btn_tab_screen" Bounds="12,4,83,22" Background="screen" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+            <Control Name="tab_screen" Bounds="5,30,354,301">
+                <Label Name="ctrl_screen" Bounds="5,14,96,22" Flags="enable-tooltip;" Text="屏幕设置" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="ctrl_scene" Bounds="5,51,96,22" Flags="enable-tooltip;" Text="场景特效" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="ctrl_skill" Bounds="5,88,96,22" Flags="enable-tooltip;" Text="技能特效" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="ctrl_vsync" Bounds="5,125,96,22" Flags="enable-tooltip;" Text="垂直同步" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="ctrl_comp" Bounds="5,162,96,22" Flags="enable-tooltip;" Text="兼容模式" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="ctrl_prec" Bounds="5,199,96,22" Flags="enable-tooltip;" Text="模型流畅度" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <RadioBox Name="radio_screen_1" Bounds="116,14,86,22" Flags="checked;right-side;" Text="窗口模式" TextFlags="left;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" Check="checkbox" />
+                <RadioBox Name="radio_screen_2" Bounds="219,14,86,22" Flags="right-side;" Text="全屏模式" TextFlags="left;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" Check="checkbox" />
+                <RadioBox Name="radio_vsync_1" Bounds="116,125,48,22" Flags="group;right-side;" Text="开" TextFlags="left;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" Check="checkbox" />
+                <RadioBox Name="radio_vsync_2" Bounds="181,125,48,22" Flags="checked;right-side;" Text="关" TextFlags="left;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" Check="checkbox" />
+                <RadioBox Name="radio_comp_1" Bounds="116,162,48,22" Flags="group;right-side;" Text="开" TextFlags="left;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" Check="checkbox" />
+                <RadioBox Name="radio_comp_2" Bounds="181,162,48,22" Flags="checked;right-side;" Text="关" TextFlags="left;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" Check="checkbox" />
+                <Label Name="" Bounds="110,48,20,24" Flags="bypass-mouse;" Text="低" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="" Bounds="314,48,20,24" Flags="bypass-mouse;" Text="高" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Slider Name="slider_effect_scene" Bounds="130,47,184,28" Slider="slider" />
+                <Label Name="" Bounds="110,85,20,24" Flags="bypass-mouse;" Text="低" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="" Bounds="314,85,20,24" Flags="bypass-mouse;" Text="高" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Slider Name="slider_effect_skill" Bounds="130,84,184,28" Slider="slider" />
+                <Label Name="" Bounds="110,196,20,24" Flags="bypass-mouse;" Text="低" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="" Bounds="314,196,20,24" Flags="bypass-mouse;" Text="高" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Slider Name="slider_precise" Bounds="130,195,184,28" Slider="slider" />
+            </Control>
+        </Tab>
+        <Tab>
+            <Button Name="btn_tab_proxy" Bounds="95,4,83,22" Background="proxy" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+            <Control Name="tab_proxy" Bounds="5,30,354,301" Flags="invisible;">
+                <Label Name="" Bounds="11,21,54,24" Flags="bypass-mouse;" Text="类型" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="" Bounds="11,50,54,24" Flags="bypass-mouse;" Text="地址" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="" Bounds="11,79,54,24" Flags="bypass-mouse;" Text="用户名" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="" Bounds="210,50,54,24" Flags="bypass-mouse;" Text="端口" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <Label Name="" Bounds="210,79,54,24" Flags="bypass-mouse;" Text="密码" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+                <TextBox Name="text_address" Bounds="72,52,133,20" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" MaxLength="255" MinNumber="-2147483648" MaxNumber="2147483647" />
+                <TextBox Name="text_port" Bounds="272,52,68,20" Flags="number-input;" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" MaxLength="-1" MinNumber="0" MaxNumber="65535" />
+                <TextBox Name="text_username" Bounds="72,81,133,20" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" MaxLength="127" MinNumber="-2147483648" MaxNumber="2147483647" />
+                <TextBox Name="text_password" Bounds="272,81,68,20" Flags="password-input;" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" MaxLength="127" MinNumber="-2147483648" MaxNumber="2147483647" />
+                <ComboBox Name="com_proxy_type" Bounds="70,21,271,24" Text="不使用代理" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" Arrow="arrow">
+                    <Property For="$LIST" Name="" Bounds="0,24,271,70" Flags="invisible;" Background="list" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:10;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" Borders="4,8,4,8" ItemHeight="18" SelectedIndex="0" HoverBackColor="#FFEE9703">
+                        <Item Text="不使用代理" />
+                        <Item Text="Socket5 代理" />
+                        <Item Text="HTTP 代理" />
+                    </Property>
+                </ComboBox>
+            </Control>
+        </Tab>
+    </TabControl>
+    <Label Name="" Bounds="117,5,120,24" Flags="bypass-mouse;" Text="游戏设置" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:12;bold;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+    <Label Name="lab_msg" Bounds="13,341,200,20" Flags="bypass-mouse;" Text="" TextFlags="left;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;" Color="#FFFF0000" OutlineColor="#FF442D0B" />
+    <Button Name="btn_close" Bounds="350,6,22,22" Background="close2" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+    <Button Name="btn_ok" Bounds="180,339,66,22" Background="button4" Text="确  定" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FF640A0A" OutlineColor="#FFFDE4AB" />
+    <Button Name="btn_cancel" Bounds="271,339,66,22" Background="button4" Text="取  消" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FF640A0A" OutlineColor="#FFFDE4AB" />
+</Form>

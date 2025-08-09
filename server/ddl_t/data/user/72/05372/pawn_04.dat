@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 5372
+IdSerial 4
+Pawns (["24":(["idx":2,"spi":11,"hid":102001,"con":11,"fronttitle":110032,"uid":"#214112#","id":311008,"=":2,"backtitle":120511,"QualityLv":9,]),"23":(["str":12,"fmcolor":2,"fronttitle":110032,"backtitle":120541,"QualityLv":10,"idx":3,"cps":12,"hid":102001,"bind":0,"fmquality":10,"EqStrMp":0,"uid":"#214117#","id":400908,"check_bind":1,"=":2,"EqStrLv":0,]),"22":(["idx":1,"hit":168,"mlast":6099,"hid":102001,"fronttitle":110032,"last":6099,"uid":"#214114#","id":310508,"=":2,"QualityLv":9,"hp":225,]),"11":(["uid":"-","id":350417,]),"10":(["uid":"-","id":350904,]),"02":(["=":1,"id":370802,"uid":"-","amount":12,]),"09":(["uid":"-","id":350912,]),"07":(["bind":2,"idx":16,"id":350411,"uid":"-",]),"08":(["uid":"-","id":350412,"amount":5,]),"01":(["uid":"-","id":370803,"=":1,"amount":6,]),])

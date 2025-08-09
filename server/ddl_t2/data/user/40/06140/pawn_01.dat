@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6140
+IdSerial 1
+Pawns (["14":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"13":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"12":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"11":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"15":(["idx":8,"id":350414,"uid":"-",]),"10":(["bind":0,"uid":"-","id":350414,"check_bind":1,]),"08":(["bind":0,"uid":"-","id":350414,"check_bind":1,]),"07":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"05":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"04":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"01":(["bind":0,"uid":"-","id":350413,"check_bind":1,]),"06":(["idx":58,"hid":102101,"bind":2,"deadtime":1572747121,"dodge":100,"inited":1,"=":5,"RandomBuff1":"dp","RandomBuff2":"dodge","id":380063,"uid":"#45504#","check_bind":1,"dp":100,]),])

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 5649
+IdSerial 3
+Pawns (["10":(["spi":7,"con":7,"fronttitle":110351,"bind":1,"uid":"-","id":311106,"backtitle":120061,"=":0,"QualityLv":7,]),"07":(["idx":3,"bind":1,"int":6,"cps":6,"uid":"-","id":310806,"backtitle":120011,]),"08":(["idx":11,"bind":1,"str":6,"uid":"-","id":311106,"backtitle":120111,"dex":6,]),])

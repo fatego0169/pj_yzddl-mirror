@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4412
+IdSerial 11
+Pawns (["02":(["str":16,"large":10,"life":10956,"mpg":2688,"magapg":1296,"apg":2376,"dex":48,"ownerid":4412,"mp":106,"friend":0,"pettype":22005,"name":"斯克倔强","spi":17,"cps":22,"spg":1995,"ele":({10,0,0,0,}),"inte":33,"con":44,"headc":0,"skills":(["10701":(/1,0,/),]),"dodg":1395,"level":1,"bind":0,"hitg":1710,"magdpg":1648,"color":0,"MaxGrow":3500,"dpg":2354,"hpg":3780,"charactor":13813,"hp":450,"baobao":1,"fight_obj":0,]),"01":(["life":8958,"large":10,"str":26,"magapg":2328,"mpg":2604,"apg":1284,"dex":27,"ownerid":4412,"mp":120,"friend":1400,"pettype":22001,"name":"毛毛天真","spg":1843,"cps":37,"spi":16,"ele":({0,0,0,10,}),"inte":41,"headc":0,"con":33,"level":1,"dodg":1782,"skills":(["10103":(/1,0,/),]),"hitg":1515,"bind":0,"color":0,"magdpg":2024,"charactor":13815,"hpg":3384,"dpg":1456,"MaxGrow":3500,"baobao":1,"hp":339,"fight_obj":0,]),])

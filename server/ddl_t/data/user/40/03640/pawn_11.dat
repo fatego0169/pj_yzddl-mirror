@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3640
+IdSerial 11
+Pawns (["01":(["str":388,"large":10,"life":6138,"magapg":1224,"mpg":2744,"apg":2492,"exp":2228808,"dex":117,"ownerid":3640,"feature":([13871:2,]),"petTrainOwner":3640,"bufGTm":([]),"nopetevent":0,"mp":1031,"friend":117401,"pettype":22079,"name":"魔剑小猫","petTrainTD":107,"cps":301,"spi":107,"spg":1962,"ele":({0,5,5,0,}),"npctype":0,"inte":107,"fight_group":1,"headc":0,"con":117,"dpg+":60,"dodg":1485,"skills":(["11103":(/1,43,/),"11104":(/1,198,/),"15004":(/1,0,/),"15003":(/1,0,/),"13871":(/2,0,/),"13679":(/1,0,/),"10106":(/1,0,/),"10501":(/1,0,/),"10901":(/1,0,/),]),"level":88,"bind":1,"hitg":1976,"color":0,"magdpg":1616,"hpg":3672,"charactor":13818,"MaxGrow":3500,"dpg":2084,"gift":0,"apg+":20,"petTrainCount":4,"baobao":1,"fight_obj":0,"hp":2051,]),])

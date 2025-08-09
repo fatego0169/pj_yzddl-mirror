@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2881
+IdSerial 1
+Pawns (["11":(["id":350903,"uid":"-",]),"06":(["idx":16,"bind":2,"uid":"-","id":350906,]),"05":(["idx":15,"bind":2,"uid":"-","id":350915,]),"03":(["idx":38,"mlast":6099,"hid":102001,"fronttitle":110032,"bind":1,"dodge":206,"last":6099,"uid":"#115789#","id":310309,"backtitle":120891,"=":2,"QualityLv":11,"hp":275,]),"04":(["str":10,"fronttitle":110131,"bind":1,"int":10,"EqStrMp":0,"product":"永恒の无双","uid":"-","id":310807,"backtitle":120891,"check_bind":1,"=":1,"QualityLv":9,"EqStrLv":0,]),"08":(["id":350904,"uid":"-",]),"09":(["idx":37,"id":350909,"uid":"-",]),])

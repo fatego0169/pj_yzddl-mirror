@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 5610
+IdSerial 11
+Pawns (["02":(["life":7952,"large":10,"str":21,"magapg":2208,"mpg":3888,"apg":1236,"dex":49,"ownerid":5610,"mp":83,"pettype":22032,"name":"蛇人宝宝","spg":1764,"cps":33,"spi":13,"ele":({0,10,0,0,}),"inte":24,"headc":0,"con":40,"level":1,"dodg":1843,"skills":(["10705":(/1,0,/),]),"hitg":1410,"bind":1,"color":0,"magdpg":2090,"charactor":13833,"hpg":2996,"dpg":1632,"MaxGrow":3500,"baobao":1,"hp":407,]),"01":(["str":40,"magapg":1288,"apg":2968,"dex":30,"mp":87,"cps":40,"spi":20,"spg":2040,"npctype":0,"con":30,"level":1,"hitg":2178,"magdpg":1746,"color":0,"gift":0,"dpg":2592,"MaxGrow":3500,"hp":309,"life":8952,"large":10,"mpg":3180,"ownerid":5610,"pettype":22017,"friend":700,"name":"剑齿虎","ele":({0,5,5,0,}),"inte":20,"headc":0,"skills":(["10901":(/1,0,/),"10701":(/1,0,/),]),"dodg":1568,"bind":1,"charactor":13823,"hpg":3686,"baobao":1,]),])

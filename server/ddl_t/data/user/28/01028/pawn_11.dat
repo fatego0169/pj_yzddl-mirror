@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 1028
+IdSerial 11
+Pawns (["02":(["str":26,"large":10,"life":8959,"magapg":1504,"mpg":2800,"apg":1188,"dex":27,"ownerid":1028,"mp":173,"pettype":22003,"friend":400,"name":"轻浮兔子","spi":53,"cps":24,"spg":2071,"ele":({0,10,0,0,}),"inte":30,"headc":0,"con":20,"dodg":1836,"skills":([]),"level":1,"bind":0,"hitg":1455,"color":0,"magdpg":2068,"petquest":({({2,22001,}),({2,22001,}),6,7,({2,22001,}),8,7,({2,22001,}),6,7,}),"charactor":13809,"hpg":3780,"dpg":2376,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":210,]),"01":(["str":65,"large":10,"life":9952,"magapg":1456,"mpg":2884,"apg":1272,"dex":40,"ownerid":1028,"mp":101,"friend":1400,"pettype":22011,"name":"石像鬼宝宝","spi":17,"cps":14,"spg":1976,"ele":({10,0,0,0,}),"inte":30,"headc":0,"con":14,"skills":([]),"dodg":1674,"level":1,"bind":0,"hitg":1395,"magdpg":2232,"color":0,"hpg":3384,"charactor":13828,"MaxGrow":3500,"dpg":2156,"baobao":1,"fight_obj":0,"hp":149,]),])

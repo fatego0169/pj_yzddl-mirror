@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 5512
+IdSerial 11
+Pawns (["01":(["str":40,"magapg":1288,"apg":2632,"dex":30,"mp":87,"spg":1980,"spi":20,"cps":40,"npctype":0,"con":30,"level":1,"hitg":2046,"rune":([343038:({1,1,100,}),]),"color":0,"magdpg":1854,"MaxGrow":3500,"dpg":2256,"gift":0,"hp":310,"large":10,"life":8958,"mpg":3060,"ownerid":5512,"friend":1400,"pettype":22017,"name":"剑齿虎","ele":({0,5,5,0,}),"inte":20,"headc":0,"dodg":1728,"skills":(["10701":(/1,0,/),"10901":(/1,0,/),]),"bind":1,"hpg":3952,"charactor":13823,"baobao":1,]),])

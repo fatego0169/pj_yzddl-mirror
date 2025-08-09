@@ -1,0 +1,24 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1606218389,])
+SaveDbase2 ([])
+Orgid 12
+Orgname "放荡者的茶会"
+Orgcontent ""
+Masterid 2786
+Mastername "星伽黑雪"
+RankData ([12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([1549211113:(["type":2,"data":({"炮灰君",}),]),1549097816:(["type":1,"data":({"星伽粉雪","炮灰君",}),]),1548862868:(["type":1,"data":({"星伽黑雪","星伽粉雪",}),]),])
+Total 11
+adv "emmmmmmmmm..."
+daily ""
+ishow 1
+Members (["2846":(["rank":12,"family":200,"race":1,"desc":"","id":"kamick66","time":1549166478,"name":"星伽储备库1","level":20,]),"2845":(["rank":12,"family":200,"race":1,"desc":"","id":"kamick55","time":1549166449,"name":"星伽藏宝库1","level":20,]),"2842":(["rank":12,"family":200,"race":1,"desc":"","id":"kamick33","time":1549166445,"name":"星伽杂物库1","level":20,]),"2843":(["rank":12,"family":200,"race":1,"desc":"","id":"kamick44","time":1549166467,"name":"星伽备用库1","level":20,]),"2806":(["rank":12,"family":200,"race":1,"desc":"","id":"kamick22","time":1549273356,"name":"星伽杂物间1","level":20,]),"2803":(["rank":12,"family":200,"race":1,"desc":"","id":"kamick11","time":1549274298,"name":"星伽符文库1","level":21,]),"2790":(["rank":12,"family":120,"race":1,"desc":"","id":"kamick3","time":1549355830,"name":"星伽初雪","level":51,]),"2791":(["rank":12,"family":120,"race":1,"desc":"","id":"kamick4","time":1549355825,"name":"星伽紫雪","level":51,]),"2786":(["rank":1,"family":110,"race":1,"desc":"","id":"kamick","time":1549512901,"name":"星伽粉雪","level":53,]),"2787":(["rank":12,"family":220,"race":1,"desc":"","id":"kamick1","time":1549355823,"name":"星伽白雪","level":51,]),"2788":(["rank":12,"family":210,"race":1,"desc":"","id":"kamick2","time":1549355821,"name":"星伽黑雪","level":51,]),])
+Joins (["8459":(["family":100,"id":"a2285593438","time":1606218389,"name":"小黑","level":21,]),])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([])

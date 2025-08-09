@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2376
+IdSerial 2
+Pawns (["04":(["idx":15,"petEgg.petId":22044,"petEgg.timeHatch":2880,"petEgg.eggName":"机械卫士宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":23,"spi":46,"cps":38,"inte":17,"dex":21,"con":35,"name":"机械卫士宝宝",]),]),"03":(["petEgg.petId":22044,"idx":12,"petEgg.eggName":"机械卫士宝宝宠物蛋","petEgg.timeHatch":2880,"id":370945,"uid":"-","petEgg.petData":(["str":57,"cps":32,"spi":13,"dex":24,"inte":39,"name":"机械卫士宝宝","con":15,]),]),"02":(["petEgg.petId":22068,"idx":11,"petEgg.eggName":"美人鱼宝宝宠物蛋","petEgg.timeHatch":1440,"id":370945,"uid":"-","petEgg.petData":(["str":21,"cps":50,"spi":25,"dex":31,"inte":43,"name":"美人鱼宝宝","con":10,]),]),"01":(["petEgg.petId":22068,"idx":8,"petEgg.eggName":"美人鱼宝宝宠物蛋","petEgg.timeHatch":2160,"id":370945,"uid":"-","petEgg.petData":(["str":24,"cps":46,"spi":15,"dex":20,"inte":33,"name":"美人鱼宝宝","con":42,]),]),])

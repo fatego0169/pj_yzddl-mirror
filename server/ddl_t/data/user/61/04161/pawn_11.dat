@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4161
+IdSerial 11
+Pawns (["04":(["str":22,"magapg":1308,"exp":84,"apg":2448,"dex":71,"nopetevent":0,"mp":100,"spi":23,"cps":16,"spg":1890,"fight_group":1,"con":37,"level":2,"hitg":1900,"magdpg":1504,"color":0,"gift":1,"MaxGrow":3500,"dpg":2288,"hp":390,"large":10,"life":8900,"mpg":2548,"ownerid":4161,"pettype":22003,"friend":457,"name":"长耳兔宝宝","ele":({0,10,0,0,}),"inte":21,"headc":0,"skills":(["10301":(/1,0,/),]),"dodg":1455,"bind":0,"hpg":3924,"charactor":13830,"fight_obj":0,"baobao":1,]),"03":(["str":23,"magapg":1188,"apg":2232,"dex":24,"mp":188,"spg":1782,"cps":23,"spi":45,"con":19,"level":1,"hitg":1976,"color":0,"magdpg":1552,"dpg":2244,"MaxGrow":3500,"hp":199,"life":7954,"large":10,"mpg":2632,"ownerid":4161,"friend":100,"pettype":22032,"name":"蛇人宝宝","ele":({0,10,0,0,}),"inte":46,"headc":0,"dodg":1515,"skills":([]),"bind":0,"charactor":13830,"hpg":3672,"baobao":1,"fight_obj":0,]),])

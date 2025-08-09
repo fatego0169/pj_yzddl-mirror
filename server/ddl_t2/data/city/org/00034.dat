@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1607270458,])
+SaveDbase2 (["orgnpcid":(["25027":1686213,"25022":1686215,"25023":1686306,"25024":1686311,]),])
+Orgid 34
+Orgname "复仇双子"
+Orgcontent ""
+Masterid 5877
+Mastername "疯子金-1"
+RankData ([1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"ad":1,"cannelad":1,"orgmessage":1,"demote":1,"name":"会长","invite":1,"remove":1,"ofichat":1,]),12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"ad":0,"cannelad":0,"orgmessage":0,"demote":0,"name":"普通会员","invite":0,"remove":0,"ofichat":0,]),])
+Record ([1603376352:(["type":1,"data":({"疯子金-1","兰博",}),]),1603376354:(["type":1,"data":({"疯子金-1","大飒蜜",}),]),1603376356:(["type":1,"data":({"疯子金-1","苏樱",}),]),1603286915:(["type":1,"data":({"疯子金-1","猎魔之剑",}),]),1603376243:(["type":1,"data":({"疯子金-1","木道人",}),]),1603376248:(["type":1,"data":({"疯子金-1","老刀把子",}),]),1603376251:(["type":1,"data":({"疯子金-1","勇者大陆真好玩",}),]),1603376234:(["type":1,"data":({"疯子金-1","我还要充钱",}),]),1603376164:(["type":1,"data":({"疯子金-1","白依依",}),]),])
+Total 19
+adv ""
+daily ""
+Members (["6181":(["exp":170,"family":222,"race":1,"time":1606721415,"level":85,"rank":12,"id":"kobe339","desc":"","npcexp":10,"name":"老刀把子",]),"8005":(["exp":810,"family":212,"race":1,"time":1606721421,"level":85,"rank":12,"id":"kobe002","desc":"","name":"大飒蜜",]),"5880":(["exp":1440,"family":121,"race":1,"time":1604686475,"level":94,"rank":12,"id":"jinruiqiqi4","desc":"","name":"疯子金-法3",]),"5881":(["exp":1440,"family":221,"race":1,"time":1604686471,"level":94,"rank":12,"id":"jinruiqiqi5","desc":"","name":"疯子金-战2",]),"6179":(["exp":1610,"family":121,"race":1,"time":1606721421,"level":85,"rank":12,"id":"lz339","desc":"","npcexp":63,"name":"白依依",]),"5877":(["exp":690,"family":212,"wishexp":300,"race":1,"time":1604686484,"level":95,"rank":1,"id":"jinruiqiqi1","desc":"","npcexp":890,"name":"疯子金-1",]),"5878":(["exp":1740,"family":122,"race":1,"time":1604686481,"level":95,"rank":12,"id":"jinruiqiqi2","desc":"","name":"疯子金-法1",]),"5879":(["exp":1060,"family":112,"race":1,"time":1604686478,"level":94,"rank":12,"id":"jinruiqiqi3","desc":"","name":"疯子金-法2",]),"6446":(["rank":12,"family":122,"id":"yyyyy394590796#2","desc":"","race":1,"name":"累死狗！","time":1603949513,"level":90,]),"6426":(["exp":20,"family":212,"race":1,"time":1603974037,"level":90,"rank":12,"id":"y394590796","desc":"","name":"失去而来1",]),"6424":(["rank":12,"family":121,"id":"yy394590796","desc":"","race":1,"name":"回忆而来2","time":1603974028,"level":90,]),"6425":(["rank":12,"family":112,"id":"yyy394590796","desc":"","race":1,"name":"找寻而来3","time":1603629099,"level":90,]),"6427":(["rank":12,"family":221,"id":"yyyy394590796","desc":"","race":1,"name":"得到而来4","time":1603895646,"level":90,]),"7736":(["exp":150,"family":222,"race":1,"time":1606721415,"level":85,"rank":12,"id":"b137835972","desc":"","npcexp":10,"name":"我还要充钱",]),"7735":(["exp":130,"family":211,"race":1,"time":1606721415,"level":85,"rank":12,"id":"a137835972#2","desc":"","npcexp":10,"name":"勇者大陆真好玩",]),"8424":(["exp":940,"family":210,"race":1,"time":1604082750,"level":69,"rank":12,"id":"qq394590796#5","desc":"","name":"猎魔之剑",]),"7732":(["exp":900,"family":112,"race":1,"time":1606721421,"level":85,"rank":12,"id":"kobe001","desc":"","npcexp":10,"name":"木道人",]),"8268":(["exp":810,"family":221,"race":1,"time":1606721421,"level":85,"rank":12,"id":"kobe003","desc":"","name":"兰博",]),"8269":(["exp":810,"family":122,"race":1,"time":1606721421,"level":85,"rank":12,"id":"kobe004","desc":"","name":"苏樱",]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([1:(["y":80,"x":36,"mapid":405,"type":210110,"itemid":370990,"score":20,"team":1,"basecash":10,]),2:(["y":72,"x":103,"mapid":404,"type":210120,"score":20,"team":1,"basecash":10,]),3:(["tasknpc":([21047:1,21044:1,21045:1,21039:1,]),"type":210130,"score":30,"team":1,"basecash":10,]),])

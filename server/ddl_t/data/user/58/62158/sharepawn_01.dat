@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 62158
+IdSerial 1
+Pawns (["29":(["idx":42,"=":2,"id":343046,"uid":"#667#","hid":102001,"init":4,"amount":1,"magap":35,]),"25":(["=":2,"id":343043,"uid":"#783#","hid":102001,"init":4,"amount":1,"magap":35,]),"21":(["ap":35,"uid":"#2692#","id":343041,"=":2,"hid":102001,"amount":1,"init":3,]),"20":(["uid":"#4771#","id":343040,"=":2,"hid":102001,"amount":1,"init":1,"hp":100,]),])

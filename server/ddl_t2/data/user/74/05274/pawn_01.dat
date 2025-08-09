@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 5274
+IdSerial 1
+Pawns (["04":(["idx":16,"uid":"-","id":370640,"amount":20,]),"03":(["idx":20,"bind":2,"uid":"-","id":371003,"=":1,"amount":1,]),"02":(["petEgg.petId":22004,"petEgg.timeHatch":120,"petEgg.eggName":"哥布林宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":25,"spi":16,"cps":31,"inte":45,"dex":27,"con":36,"name":"哥布林宝宝",]),]),"01":(["petEgg.petId":22011,"petEgg.timeHatch":120,"petEgg.eggName":"石像鬼宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":29,"spi":49,"cps":24,"inte":39,"dex":23,"con":16,"name":"石像鬼宝宝",]),]),])

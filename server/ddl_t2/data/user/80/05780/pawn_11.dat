@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 5780
+IdSerial 11
+Pawns (["01":(["life":7956,"large":10,"str":58,"magapg":2472,"mpg":2548,"apg":1140,"dex":33,"ownerid":5780,"mp":68,"pettype":22004,"name":"哥布林宝宝","spg":1976,"cps":14,"spi":21,"ele":({0,0,10,0,}),"inte":10,"headc":0,"con":44,"level":1,"dodg":1638,"skills":(["10901":(/1,0,/),]),"hitg":1500,"bind":0,"color":0,"magdpg":1680,"charactor":13826,"hpg":3852,"dpg":2244,"MaxGrow":3500,"baobao":1,"hp":450,]),])

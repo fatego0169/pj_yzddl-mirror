@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 76720
+IdSerial 1
+Pawns (["20":(["bind":1,"idx":66,"last":10099,"uid":"#263662#","id":311507,"backtitle":120521,"=":2,"QualityLv":11,"mlast":10099,"hid":102001,"magap":550,"dp":137,"fronttitle":110202,]),"19":(["bind":1,"idx":61,"int":13,"spi":13,"uid":"#263658#","id":311007,"backtitle":120951,"=":2,"QualityLv":11,"hid":102001,"fronttitle":110202,]),"01":(["bind":1,"idx":3,"spi":16,"uid":"#262688#","id":310809,"backtitle":121061,"=":3,"dex":16,"QualityLv":12,"hid":102001,"fronttitle":110072,]),])

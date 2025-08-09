@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 1505
+IdSerial 1
+Pawns (["09":(["bind":1,"ap":120,"last":10099,"uid":"-","id":311402,"backtitle":120641,"=":0,"mlast":10099,"QualityLv":3,"fronttitle":110011,]),"08":(["idx":209,"dodge":15,"last":6079,"uid":"-","id":310301,"mlast":6099,"hp":20,]),"07":(["idx":208,"last":6079,"uid":"-","id":310501,"hit":15,"mlast":6099,"hp":20,]),"06":(["idx":207,"last":8079,"uid":"-","id":310701,"mlast":8099,"hp":40,"dp":10,]),"05":(["bind":2,"EqStrMp":(["mp":40,"magdp":10,]),"mp":80,"last":8099,"uid":"-","id":310602,"backtitle":110021,"magdp":20,"mlast":8099,"EqStrLv":1,"fronttitle":110011,]),"04":(["bind":2,"uid":"-","id":350906,]),"03":(["idx":1,"last":10099,"uid":"-","id":311501,"mlast":10099,"magap":40,"dp":10,]),"02":(["idx":210,"last":6095,"uid":"-","id":310401,"mlast":6099,"speed":20,]),"01":(["bind":2,"last":10099,"uid":"-","id":311501,"backtitle":120601,"mlast":10099,"magap":40,"dp":10,]),])

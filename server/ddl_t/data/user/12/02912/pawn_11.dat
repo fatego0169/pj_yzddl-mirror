@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2912
+IdSerial 11
+Pawns (["01":(["str":13,"magapg":2616,"apg":1212,"dex":12,"mp":123,"spg":1919,"cps":50,"spi":20,"con":48,"level":1,"hitg":1380,"magdpg":1744,"color":0,"MaxGrow":3500,"dpg":2156,"hp":487,"life":9956,"large":10,"mpg":3600,"ownerid":2912,"pettype":22023,"friend":400,"name":"狮鹫宝宝","ele":({0,0,0,10,}),"inte":37,"headc":0,"skills":([]),"dodg":1818,"bind":1,"hpg":2856,"charactor":13801,"fight_obj":0,"baobao":1,]),])

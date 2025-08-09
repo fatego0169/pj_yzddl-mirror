@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4257
+IdSerial 11
+Pawns (["01":(["life":7854,"large":10,"str":112,"mpg":3090,"magapg":1260,"apg":2820,"exp":7239,"dex":48,"ownerid":4257,"feature":([13803:2,]),"petTrainOwner":4257,"mp":298,"friend":98367,"pettype":22073,"name":"物·猫子","dodg+":20,"petTrainTD":200,"cps":94,"spi":38,"spg":2020,"ele":({0,5,5,0,}),"npctype":0,"inte":38,"sp":12,"fight_group":1,"headc":0,"con":48,"dpg+":40,"dodg":1668,"skills":(["15205":(/1,0,/),"15203":(/1,0,/),"13803":(/2,0,/),"11104":(/1,31,/),"15222":(/1,0,/),"15219":(/1,0,/),"13673":(/1,0,/),"15211":(/1,0,/),]),"level":19,"bind":1,"hitg":2046,"color":0,"magdpg":1638,"petquest":({28,8,({4,406,}),12,12,({4,412,}),({4,406,}),({2,22017,}),12,({4,406,}),}),"hpg":3686,"charactor":13818,"MaxGrow":3500,"dpg":2584,"gift":0,"apg+":20,"petTrainCount":4,"baobao":1,"fight_obj":0,"hp":666,]),])

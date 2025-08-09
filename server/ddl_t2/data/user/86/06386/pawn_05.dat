@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6386
+IdSerial 5
+Pawns (["21":(["idx":43,"hit":100,"hid":102101,"bind":2,"deadtime":1577188510,"dodge":100,"inited":1,"=":5,"RandomBuff1":"hit","RandomBuff2":"dodge","check_bind":1,"id":380115,"uid":"#76596#",]),"16":(["bind":1,"uid":"#68729#","id":370296,"=":3,"hid":102101,"tjlevel":1,]),"18":(["bind":2,"idx":25,"=":1,"id":380257,"uid":"-","amount":2,]),])

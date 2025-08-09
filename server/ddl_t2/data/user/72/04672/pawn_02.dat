@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4672
+IdSerial 2
+Pawns (["01":(["petEgg.petId":22004,"idx":27,"petEgg.eggName":"哥布林宝宝宠物蛋","petEgg.timeHatch":120,"id":370945,"uid":"-","petEgg.petData":(["str":14,"cps":47,"spi":26,"dex":33,"inte":47,"name":"哥布林宝宝","con":13,]),]),"02":(["petEgg.petId":22004,"idx":28,"petEgg.eggName":"哥布林宝宝宠物蛋","petEgg.timeHatch":180,"id":370945,"uid":"-","petEgg.petData":(["str":11,"cps":19,"spi":30,"dex":34,"inte":42,"name":"哥布林宝宝","con":44,]),]),"03":(["petEgg.petId":22004,"idx":25,"petEgg.eggName":"哥布林宝宝宠物蛋","petEgg.timeHatch":120,"id":370945,"uid":"-","petEgg.petData":(["str":51,"cps":23,"spi":23,"dex":31,"inte":41,"name":"哥布林宝宝","con":11,]),]),"04":(["petEgg.petId":22004,"idx":29,"petEgg.eggName":"哥布林宝宝宠物蛋","petEgg.timeHatch":180,"id":370945,"uid":"-","petEgg.petData":(["str":13,"cps":40,"spi":53,"dex":36,"inte":26,"name":"哥布林宝宝","con":12,]),]),"05":(["bind":2,"id":350414,"uid":"-",]),])

@@ -1,0 +1,15 @@
+#/sys/sys/count.cpp
+SaveDatabase (["dragon3":1,"dragon1":1,"dragon2":1,"savetime":1610078400,"shd_drg":1,"eleboss":({370201,370198,370199,370200,}),"doom_drg_kill_day":7,"shd_drg_kill_day":365,"doom_drg":1,])
+SaveDbase2 (["itemprice2":(["350412":0,"350410":0,"350411":0,"350415":0,]),"drop":([3:([]),2:(["month":8,370178:1,]),1:([]),]),"AFO":(["CheckPoint":369,]),"SPRING_JOY":(["TPrize":([]),"SPrize":([]),]),"hpny":(["360051":6,"day":35,"360055":1,]),])
+iDay 333
+DayData (["11300bossdrop":1,])
+IncomeName ({"sell",})
+UseName ({"buy","buyback","chat","repair",})
+CommandName ({"LOGIN","key","set","quest","tips","go","check","£­£­","ptychk","desc","buyitem","clone","tell","update","reboot","who","family","go2map","kill","say","use","look","talk","war","logindelete","pet","quitwar","move","titletask","jump","team","ÎÞÐ§","quit","friend","gift","getspecial","drop","give","chat","petEgg","use2","shelter","vipset","pettalk","list","sell","piccheck","buy","award","buyback","teacher","learn","petmix","exchange","remove","store","pawn","call","make2","info","spmoney","repair","ht","sharepawn","sos","mail","spacemove","petpawn","eat","bind","skl","teamuse","make_food","tt","st","commission","org","rune","title","RELOGIN","fight","changemoney","buy2","list2","sell2","make3","sethair","ot","orgpawn","taskchat","petitem","buypet","make4","gmset","ot2","black","orgtask","gift2","secure","divideitem","resort","diamondexchange","lt","fly","ft","event","goto","gonggao",})
+FamilyCount ([])
+EquipCount ([])
+SceneTask ([])
+Pet ([])
+Couple ([360002:6643,360003:6605,0:18295,])
+Couple2 (["day":8,])
+Parliament ([0:27184,1:0,])

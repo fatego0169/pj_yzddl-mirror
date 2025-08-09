@@ -1,0 +1,13 @@
+#/sys/party/jester.cpp
+SaveDatabase ([])
+SaveDbase2 ([])
+partyindex 2
+diamondnum ({0,0,0,})
+papernum ({0,0,0,})
+isInTeam ({0,0,0,})
+iMaxMark ({0,0,0,})
+iShortTm ({0,0,0,})
+Id ({0,0,0,})
+name ({"","","",})
+curdate 258
+m_bInitFlag 1

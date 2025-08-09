@@ -1,0 +1,16 @@
+#/sys/sys/savelog.cpp
+SaveDatabase (["savetime":1609846330,])
+SaveDbase2 ([])
+iDay 5
+SceneRecord ([])
+ActionRecord ([6:1,])
+ConvertLevelRecord ([])
+ConvertFamilyRecord ([])
+ConvertMoneyRecord ([])
+PetEggRecord ([])
+SocialRecord ([])
+QuestRecord ([])
+VerifyRecord ([])
+SkillRecord ([10101:(["count":1,"level":1,]),10501:(["count":1,"level":1,]),])
+StrongRecord ([])
+PetMixRecord ([])

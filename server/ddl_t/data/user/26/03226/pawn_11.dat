@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3226
+IdSerial 11
+Pawns (["02":(["str":40,"magapg":1274,"apg":2912,"dex":30,"mp":87,"spg":1800,"spi":20,"cps":40,"npctype":0,"con":30,"level":1,"hitg":2024,"magdpg":1746,"color":0,"gift":0,"dpg":2568,"MaxGrow":3500,"hp":309,"large":10,"life":8950,"mpg":3060,"ownerid":3226,"pettype":22017,"friend":100,"name":"剑齿虎","ele":({0,5,5,0,}),"inte":20,"headc":0,"skills":(["10901":(/1,0,/),"10701":(/1,0,/),]),"dodg":1680,"bind":1,"charactor":13823,"hpg":3610,"fight_obj":0,"baobao":1,]),])

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6435
+IdSerial 4
+Pawns (["09":(["addfronttitle":({110413,110423,110463,}),"bind":1,"last":10099,"uid":"#51934#","id":371037,"=":3,"mlast":10099,"hid":102101,"QualityLv":13,"addbacktitle":({120851,120861,}),"magap":715,"dp":178,]),"07":(["idx":16,"bind":2,"uid":"-","id":380013,"amount":28,]),"06":(["bind":2,"uid":"-","id":380039,"amount":1,]),"05":(["bind":2,"uid":"-","id":370618,"amount":30,]),"04":(["bind":2,"uid":"-","id":370617,"amount":29,]),"03":(["uid":"-","id":370121,"amount":5,]),"02":(["uid":"#71716#","id":370119,"=":3,"hid":102101,]),"01":(["bind":2,"uid":"-","id":320009,"amount":30,]),"08":(["str":10,"cps":10,"fronttitle":110091,"bind":1,"EqStrMp":0,"product":"秦夕颜","backtitle":120701,"check_bind":1,"=":1,"id":311107,"uid":"-","QualityLv":9,"EqStrLv":0,]),])

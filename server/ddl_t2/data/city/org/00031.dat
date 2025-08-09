@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1592928085,])
+SaveDbase2 ([])
+Orgid 31
+Orgname "长得丑想得美"
+Orgcontent ""
+Masterid 8017
+Mastername "KK丶"
+RankData ([12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([])
+Total 10
+adv ""
+daily ""
+Members (["8029":(["rank":12,"family":100,"race":1,"desc":"","id":"f5gdragon","time":1592744009,"name":"ff丶","level":17,]),"8021":(["rank":12,"family":120,"race":1,"desc":"","id":"f4gdragon","time":1592928085,"name":"yy丶","level":47,]),"8020":(["rank":12,"family":110,"race":1,"desc":"","id":"f3gdragon","time":1592844012,"name":"rr丶","level":47,]),"8019":(["rank":12,"family":220,"race":1,"desc":"","id":"f2gdragon","time":1592844010,"name":"ww丶","level":47,]),"8038":(["rank":12,"family":100,"race":1,"desc":"","id":"f9gdragon","time":1592729372,"name":"z4丶","level":10,]),"8037":(["rank":12,"family":200,"race":1,"desc":"","id":"f8gdragon","time":1592729370,"name":"z3丶","level":10,]),"8036":(["rank":12,"family":200,"race":1,"desc":"","id":"f7gdragon","time":1592729284,"name":"z2丶","level":11,]),"8035":(["rank":12,"family":200,"race":1,"desc":"","id":"f6gdragon","time":1592729252,"name":"z1丶","level":11,]),"8018":(["rank":12,"family":110,"race":1,"desc":"","id":"f1gdragon","time":1592844016,"name":"ss丶","level":48,]),"8017":(["rank":1,"family":210,"race":1,"desc":"","id":"rex54288","time":1592899719,"name":"KK丶","level":49,]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([])

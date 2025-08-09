@@ -1,0 +1,16 @@
+#/sys/sys/log.cpp
+SaveDatabase ([])
+SaveDbase2 (["drop":(["5":20,"3":42,"4":24,"2":323,"0":708,"1":2318,"kill":49679,]),"waste":(["year":2018,"hour":22,"day":16,"month":9,]),"kill":(["year":2018,"day":16,"month":9,]),"night":(["year":2018,"hour":23,"1":6,"day":27,"month":5,]),"btwaste":(["year":2018,"hour":22,"day":16,"month":9,]),"bt":(["year":2018,"hour":22,"day":16,"month":9,]),"output":(["year":2018,"hour":22,"day":16,"month":9,]),])
+maoxianfinishnum 188
+hanhuifinishnum 153
+paperfinishnum 3
+usepapertotal 25
+joinjesternum 19
+finishjesternum 16
+raredropnum 34
+joinmissroomnum 1
+flag 1
+curdate 258
+otherspacenum ({0,0,0,0,0,0,0,0,0,0,})
+otherspacewinnum ({0,0,0,0,0,0,0,0,0,0,})
+sdate "2018-09-16"

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 8005
+IdSerial 4
+Pawns (["24":(["addfronttitle":({110063,110153,110343,}),"magdp":357,"mlast":10099,"hid":102101,"bind":2,"EqStrMp":(["magdp":134,"dp":201,]),"last":10099,"uid":"#147507#","id":311632,"=":3,"QualityLv":13,"EqStrLv":6,"dp":536,]),])

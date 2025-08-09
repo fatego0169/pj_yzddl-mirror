@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2881
+IdSerial 11
+Pawns (["02":(["str":33,"large":10,"life":9957,"magapg":2280,"mpg":2996,"apg":1188,"dex":66,"ownerid":2881,"mp":49,"friend":0,"pettype":22071,"name":"蘑菇宝宝","spi":11,"cps":30,"spg":1767,"ele":({10,0,0,0,}),"inte":10,"headc":0,"con":30,"dodg":1908,"skills":(["10701":(/1,0,/),]),"level":1,"bind":0,"hitg":1575,"color":0,"magdpg":2002,"charactor":13808,"hpg":3276,"dpg":1568,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":308,]),"01":(["str":20,"large":10,"life":9959,"magapg":1200,"mpg":2716,"apg":2208,"dex":12,"ownerid":2881,"mp":164,"friend":0,"pettype":22071,"name":"蘑菇宝宝","spi":44,"cps":51,"spg":1818,"ele":({10,0,0,0,}),"inte":35,"headc":0,"con":18,"dodg":1620,"skills":([]),"level":1,"bind":0,"hitg":1976,"color":0,"magdpg":2024,"charactor":13831,"hpg":3492,"dpg":1600,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":189,]),])

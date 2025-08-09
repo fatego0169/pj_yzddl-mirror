@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 7849
+IdSerial 11
+Pawns (["05":(["str":20,"life":9952,"large":10,"magapg":1272,"mpg":2940,"apg":2352,"dex":52,"ownerid":7849,"mp":167,"friend":0,"pettype":22054,"name":"倔强马","spg":1767,"cps":10,"spi":45,"ele":({0,10,0,0,}),"inte":35,"headc":0,"con":18,"dodg":1530,"skills":([]),"level":1,"bind":0,"hitg":1836,"color":0,"magdpg":1440,"charactor":13813,"hpg":3528,"dpg":2024,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":189,]),"01":(["str":89,"large":10,"life":7522,"magapg":1472,"mpg":2856,"apg":1272,"exp":71319,"dex":253,"ownerid":7849,"mp":784,"friend":0,"pettype":22013,"name":"轻浮野猪人","spi":94,"cps":93,"spg":1995,"ele":({0,0,10,0,}),"inte":84,"fight_group":1,"headc":0,"con":216,"dodg":1728,"skills":([]),"level":60,"bind":0,"hitg":1410,"color":0,"magdpg":2024,"charactor":13809,"hpg":3672,"dpg":2616,"MaxGrow":3500,"gift":0,"baobao":1,"fight_obj":0,"hp":2747,]),])

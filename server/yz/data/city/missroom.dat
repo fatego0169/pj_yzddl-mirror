@@ -1,0 +1,10 @@
+#/task/missroom/missroomdata.c
+mxSortWeekRedCur ({})
+mxSortWeekRedPast ({})
+mxSortWeekBlackCur ({})
+mxSortWeekBlackPast ({})
+mxSortDayRedCur ({})
+mxSortDayRedPast ({})
+mxSortDayBlackCur ({})
+mxSortDayBlackPast ({})
+niBonusTop ({})

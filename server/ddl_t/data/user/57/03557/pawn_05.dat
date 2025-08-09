@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3557
+IdSerial 5
+Pawns (["02":(["idx":36,"petEgg.petId":22012,"petEgg.timeHatch":120,"petEgg.eggName":"老虎宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":30,"spi":36,"cps":41,"inte":40,"dex":17,"con":16,"name":"老虎宝宝",]),]),])

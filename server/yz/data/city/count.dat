@@ -1,0 +1,13 @@
+#/sys/sys/count.cpp
+SaveDatabase ([])
+SaveDbase2 (["itemprice2":([]),"drop":([3:([370147:1,"day":148,]),2:([]),1:([]),]),])
+IncomeName ({"sell",})
+UseName ({"chat","buy","repair","buyback",})
+CommandName ({"LOGIN","key","tips","quest","go","check","£­£­","buyitem","look","talk","desc","use","jump","war","call","use2","team","move","spmoney","kill","pet","gift","pettalk","ÎÞÐ§","drop","set","chat","ht","store","friend","list","sell","buy","make_food","piccheck","titletask","pawn","learn","spacemove","teacher","give","RELOGIN","list2","buypet","mail","exchange","quit","say","ptychk","openbox","repair","buyback","title","remove","make2","buy2","sell2","shelter","eat","teamuse","who","goto","changemoney","tell","shop","org","secure","go2map","petpawn","commission",})
+FamilyCount ([])
+EquipCount ([])
+SceneTask ([])
+Pet ([])
+Couple ([360003:45,360002:34,0:5762,])
+Couple2 (["day":259,])
+Parliament ([0:5763,])

@@ -1,0 +1,15 @@
+#/sys/sys/count.cpp
+SaveDatabase (["dragon3":1,"dragon1":1,"dragon2":1,"savetime":1610079693,"twins_kill_day":168,"eleboss":({370199,370201,370200,370198,}),"shd_drg":1,"twins":1,"doom_drg_kill_day":8,"shd_drg_kill_day":1,"doom_drg":1,])
+SaveDbase2 (["itemprice2":(["350415":0,"350412":0,"350410":0,"350411":0,]),"AFO":(["CheckPoint":369,]),"drop":([1:([]),2:([370377:1,"month":10,]),3:([]),]),"SPRING_JOY":(["Team":({({3,2,6,1041,"永恒の无双",1056,"永恒の粒栗",1089,"永恒の未央",1047,"永恒の玖酒",1151,"永恒の星河",}),({3,2,7,1041,"永恒の无双",1056,"永恒の粒栗",1089,"永恒の未央",1062,"永恒の弥央",1047,"永恒の玖酒",}),({3,2,7,1041,"永恒の无双",1056,"永恒の粒栗",1089,"永恒の未央",1062,"永恒の弥央",1047,"永恒の玖酒",}),({3,2,7,1041,"永恒の无双",1056,"永恒の粒栗",1089,"永恒の未央",1062,"永恒の弥央",1047,"永恒の玖酒",}),({3,2,7,1041,"永恒の无双",1056,"永恒の粒栗",1089,"永恒の未央",1062,"永恒の弥央",1047,"永恒の玖酒",}),({3,2,7,1041,"永恒の无双",1056,"永恒の粒栗",1089,"永恒の未央",1062,"永恒の弥央",1047,"永恒の玖酒",}),}),"TPrize":([1151:-1,1089:-1,1056:-1,1062:-1,1041:-1,1047:-1,]),"Single":({({55,1041,"永恒の无双",}),({55,1056,"永恒の粒栗",}),({55,1089,"永恒の未央",}),({55,1047,"永恒の玖酒",}),({36,1062,"永恒の弥央",}),({19,1151,"永恒の星河",}),({7,1067,"暴力主教",}),({7,1054,"暴力小白龙",}),({7,1029,"暴力夫人",}),({7,1039,"暴力圣言",}),}),"SPrize":([1151:-1,1089:-1,1056:-1,1062:-1,1067:-1,1041:-1,1047:-1,1054:-1,1029:-1,1039:-1,]),]),"hpny":(["day":35,"360055":1,]),])
+iDay 3
+DayData (["11300bossdrop":1,])
+IncomeName ({"sell",})
+UseName ({"buy","buyback","repair","chat",})
+CommandName ({"LOGIN","key","set","quest","tips","go","reboot","����","check","ptychk","desc","vipset","use","move","��Ч","buyitem","getspecial","update","look","talk","family","go2map","jump","goto","kill","logindelete","call","gmset","war","who","piccheck","drop","clone","award","spmoney","list","gift","pet","quit","friend","team","pettalk","petEgg","give","say","st","titletask","chat","remove","mail","sell","use2","buy","exchange","quitwar","tt","store","buyback","repair","teacher","shelter","pawn","petpawn","petmix","learn","tell","sos","taskchat","sharepawn","fight","eat","spacemove","commission","gonggao","make2","secure","make_food","skl","bind","buy2","list2","sell2","rune","org","ot","title","teamuse","RELOGIN","petitem","make3","sethair","changemoney","divideitem","make4","event","buypet","gift2","resort","hp","shop","summon","ht","ot2","dest","lt","black","orgpawn","orgtask","info","diamondexchange","ip","ft","scenefight","fly","recover","lock","kickout","ct",})
+FamilyCount ([])
+EquipCount ([])
+SceneTask ([])
+Pet ([])
+Couple ([360002:3493,360003:3534,0:14263,])
+Couple2 (["day":8,])
+Parliament ([1:0,0:35244,])

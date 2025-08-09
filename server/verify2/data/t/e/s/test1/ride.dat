@@ -1,0 +1,4 @@
+#/inh/user/ride.c
+OwnerNumber 10
+RideInfoDB ([])
+FeedBonus 50

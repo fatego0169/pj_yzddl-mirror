@@ -1,0 +1,8 @@
+#/inh/user/friend.c
+IdNumber 7487
+Friends ([7488:(/"batman",0,0,1,100,9004,14,0,0,61,/),7437:(/"AlexJ",0,0,1,200,9001,15,0,0,61,/),])
+Blacks ([])
+Groups ({0,0,0,0,0,0,0,0,0,0,0,0,})
+Admirers ({})
+BothFriends ({({}),7437,})
+FriendPointlist ({7488,7437,})

@@ -1,0 +1,6 @@
+#/inh/std/teacher.c
+SaveDatabase (["savetime":1554903128,])
+SaveDbase2 ([])
+Owner 1213
+iMonth 3
+Student ([1217:(["bonus":107,"gold":2144,"race":1,"time":1551974492,"level":87,"sex":1,"less":107,"dot":4,"name":"永恒の墨白","job":112,]),1216:(["bonus":18,"gold":369,"race":1,"time":1551974604,"level":87,"sex":1,"less":18,"dot":9,"name":"永恒の千城","job":221,]),1220:(["bonus":96,"gold":1933,"race":1,"time":1551974622,"level":87,"sex":2,"less":96,"dot":13,"name":"永恒の花开","job":122,]),1225:(["bonus":36,"gold":720,"race":1,"time":1551974633,"level":87,"sex":2,"less":36,"name":"永恒の花落","dot":0,"job":121,]),])

@@ -1,0 +1,26 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1567353647,])
+SaveDbase2 (["orgnpcid":(["25027":12859154,"25022":12859156,]),])
+Orgid 21
+Orgname "竿炮么"
+Orgcontent ""
+Masterid 3845
+Mastername "溯丶"
+RankData ([12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([])
+Total 10
+adv ""
+daily ""
+openmap 1
+Members (["3970":(["rank":12,"family":200,"race":1,"desc":"","id":"s64654535","time":1564238830,"name":"扑街丶魔剑","level":39,]),"2120":(["rank":12,"family":210,"race":1,"desc":"","id":"ren333","time":1565534405,"name":"大斧头","level":62,]),"2518":(["rank":12,"family":120,"race":1,"desc":"","id":"ren666","time":1565534412,"name":"大奶爸","level":60,]),"2517":(["rank":12,"family":120,"race":1,"desc":"","id":"ren777","time":1565534415,"name":"圣言师","level":60,]),"3845":(["exp":560,"family":221,"race":1,"time":1567336368,"level":90,"rank":1,"desc":"","id":"j546669043","name":"溯丶",]),"3971":(["rank":12,"family":200,"race":1,"desc":"","id":"q64654535","time":1564153126,"name":"扑街丶魔铠","level":39,]),"3972":(["rank":12,"family":100,"race":1,"desc":"","id":"d64654535","time":1564238860,"name":"扑街丶元素","level":39,]),"2504":(["rank":12,"family":110,"race":1,"desc":"","id":"ren555","time":1565534410,"name":"大咒术师","level":60,]),"1079":(["rank":12,"family":210,"race":1,"desc":"","id":"ren147","time":1565534407,"name":"BOSS","level":63,]),"3973":(["rank":12,"family":200,"race":1,"desc":"","id":"w64654535#5","time":1564153378,"name":"扑街丶狂战","level":35,]),])
+Joins ([])
+Exp 560
+Level 1
+skilllist ({})
+org_npc_map ([25022:(["exp":0,"dayexp":0,"level":1,]),])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([8:(["type":210180,"proctecnpc":21059,"team":2,"score":50,"basecash":15,"accpetnpc":21040,]),7:(["type":210170,"team":2,"score":100,"basecash":15,]),6:(["pk":1,"tasknpc":([25024:1,25022:1,25023:1,25021:1,]),"team":2,"score":100,"orgid":11,"orgname":"刺头","type":210160,"reducescore":500,"basecash":25,]),5:(["pk":1,"team":2,"score":100,"orgid":10,"orgname":"贪玩一族","type":210150,"reducescore":500,"basecash":20,]),4:(["pk":1,"itemid":370989,"team":2,"score":100,"orgid":19,"orgname":"艹茓","type":210140,"reducescore":500,"basecash":25,]),3:(["type":210130,"tasknpc":([21179:1,21042:1,21045:1,21038:1,]),"team":1,"score":30,"basecash":10,]),2:(["type":210120,"mapid":403,"x":66,"y":104,"team":1,"score":20,"basecash":10,]),1:(["type":210110,"mapid":400,"x":137,"y":123,"itemid":370990,"team":1,"score":20,"basecash":10,]),])

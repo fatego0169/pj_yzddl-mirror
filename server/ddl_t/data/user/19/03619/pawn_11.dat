@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3619
+IdSerial 11
+Pawns (["01":(["str":50,"life":11952,"large":10,"magapg":2772,"mpg":3060,"apg":1428,"dex":20,"ownerid":3619,"mp":143,"friend":0,"pettype":22049,"name":"战斗铠甲宝宝","spg":2354,"cps":32,"spi":44,"ele":({0,0,10,0,}),"inte":24,"headc":0,"con":10,"dodg":1920,"skills":(["10302":(/1,0,/),]),"level":1,"bind":0,"hitg":1664,"color":0,"magdpg":2520,"petquest":({({1,330230,}),({1,330230,}),({1,330230,}),({2,22048,}),7,({1,330230,}),6,({2,22048,}),({2,22048,}),({2,22048,}),}),"charactor":13815,"hpg":3496,"dpg":1944,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":109,]),])

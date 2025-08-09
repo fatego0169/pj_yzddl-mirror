@@ -1,0 +1,49 @@
+#!/bin/sh
+# Created by KJH for learning shell
+
+args=$@
+
+path=$(cd "$(dirname "$0")"; pwd)
+oldpath=$(pwd)
+softwarelist="datas hub gse"
+
+iflog=0
+openclose=1
+
+mv -f go2game.com go2game.bak
+cp -f $path/ini/preload_run.ini $path/ini/preload.ini
+find ./sys -name *.cpp -delete 
+
+for arg in $args
+do
+	if [ "$arg" = "log" ]; then
+		iflog=1
+	elif [ "$arg" = "stop" ]; then
+		openclose=0
+	fi
+done
+
+for software in $softwarelist
+do
+	echo "killing ${path}/$software"
+	killall -9 ${path}/$software
+done
+
+if [ $openclose -eq 1 ]; then
+	cd $path
+	rm -f $path"/log/runtime.txt"
+    for software in $softwarelist
+	do
+		if [ $iflog -eq 1 ]; then
+			logfile=${path}/${software}.log
+		else
+			logfile=/dev/NULL
+		fi
+		echo "Starting ${path}/${software}"
+		nohup ${path}/${software} >& $logfile &
+	done
+	cd $oldpath
+fi
+
+echo "Done!"
+

@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 79770
+IdSerial 1
+Pawns (["11":(["mlast":10099,"fronttitle":110131,"bind":1,"ap":300,"=":0,"backtitle":120011,"id":311205,"uid":"-","last":10099,"QualityLv":6,]),"29":(["addfronttitle":({110491,}),"magdp":16,"hit":16,"mlast":10099,"EqStrMp":([]),"last":10099,"uid":"-","id":346011,"=":1,"QualityLv":3,"init":1,"magap":10,"EqStrLv":0,]),])

@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1605106800,])
+SaveDbase2 (["orgnpcid":(["25027":456475,"25023":518236,"25024":518197,"25022":456477,]),])
+Orgid 28
+Orgname "小公会"
+Orgcontent ""
+Masterid 3055
+Mastername "倾城绝恋"
+RankData ([2:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":1,"name":"一阶会员","ofichat":0,]),12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([1580468812:(["type":4,"data":({"倾城绝恋","倾城绝纞","一阶会员",}),]),1580468808:(["type":4,"data":({"倾城绝恋","倾城绝覝","一阶会员",}),]),1580468790:(["type":4,"data":({"倾城绝恋","倾城倾国","一阶会员",}),]),1580468785:(["type":4,"data":({"倾城绝恋","倾国倾城","一阶会员",}),]),1580737958:(["type":1,"data":({"倾城绝恋","白云黑土",}),]),1580216715:(["type":1,"data":({"倾城绝恋","倾国倾城",}),]),1580216713:(["type":1,"data":({"倾城绝恋","倾城倾国",}),]),])
+Total 13
+adv ""
+daily "1B幸达尔 174 179  2B 山谷 "
+Members (["3231":(["rank":12,"family":210,"race":1,"desc":"","id":"a645745#2","time":1581917906,"name":"白云黑土","level":69,]),"3194":(["exp":2100,"family":122,"race":1,"time":1588423533,"level":100,"rank":2,"desc":"","id":"aa645745","name":"倾城倾国",]),"7150":(["rank":12,"family":200,"race":1,"desc":"","id":"elaine00","time":1603191549,"name":"辉煌","level":17,]),"3056":(["exp":20,"family":111,"race":1,"time":1594359543,"level":86,"rank":2,"desc":"","id":"z645745","name":"倾城绝纞",]),"3055":(["exp":2380,"family":212,"race":1,"time":1588426663,"level":100,"rank":1,"desc":"","id":"zx645745","name":"倾城绝恋",]),"6915":(["rank":12,"family":200,"race":1,"desc":"","id":"elaine93","time":1601783591,"name":"煌煌","level":19,]),"3724":(["rank":2,"family":211,"race":1,"desc":"","id":"zx890711","time":1582301639,"name":"倾城绝覝","level":83,]),"3947":(["rank":12,"family":100,"race":1,"desc":"","id":"z890711#2","time":1580878190,"name":"倾城清歌","level":38,]),"3949":(["rank":12,"family":200,"race":1,"desc":"","id":"aa645745#2","time":1582300710,"name":"倾国倾程","level":33,]),"3122":(["exp":1540,"family":121,"race":1,"time":1588423768,"level":100,"rank":2,"desc":"","id":"a645745","name":"倾国倾城",]),"7189":(["rank":12,"family":212,"race":1,"desc":"","id":"","time":1580209175,"name":"清澈0","level":100,]),"7187":(["rank":12,"family":212,"race":1,"desc":"","id":"","time":1580209175,"name":"清晨","level":100,]),"7184":(["exp":620,"family":220,"race":1,"time":1581920841,"level":67,"rank":12,"desc":"","id":"s645745","name":"青城",]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([8:(["type":210180,"proctecnpc":21052,"team":2,"score":50,"basecash":15,"accpetnpc":21046,]),7:(["type":210170,"team":2,"score":100,"basecash":15,]),6:(["pk":1,"tasknpc":([25024:1,25022:1,25023:1,25021:1,]),"team":2,"score":100,"orgid":11,"orgname":"刺头","type":210160,"reducescore":500,"basecash":25,]),5:(["pk":1,"team":2,"score":100,"orgid":9,"orgname":"╰永恒の翼ゞ","type":210150,"reducescore":500,"basecash":20,]),4:(["pk":1,"itemid":370989,"team":2,"score":100,"orgid":10,"orgname":"贪玩一族","type":210140,"reducescore":500,"basecash":25,]),3:(["type":210130,"tasknpc":([21042:1,21041:1,21157:1,21038:1,]),"team":1,"score":30,"basecash":10,]),2:(["type":210120,"mapid":403,"x":129,"y":26,"team":1,"score":20,"basecash":10,]),1:(["type":210110,"mapid":408,"x":140,"y":42,"itemid":370990,"team":1,"score":20,"basecash":10,]),])

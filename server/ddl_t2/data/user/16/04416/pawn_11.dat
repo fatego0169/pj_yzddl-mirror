@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4416
+IdSerial 11
+Pawns (["01":(["life":8890,"large":10,"str":48,"magapg":2160,"mpg":2520,"apg":1200,"exp":354,"dex":61,"ownerid":4416,"mp":297,"friend":1816,"pettype":22001,"name":"毛毛虫宝宝","spg":2033,"cps":27,"spi":42,"ele":({0,0,0,10,}),"inte":66,"fight_group":1,"sp":2,"headc":0,"con":56,"level":13,"dodg":1872,"skills":([]),"hitg":1380,"bind":0,"color":0,"magdpg":2398,"charactor":13808,"hpg":3528,"dpg":1744,"MaxGrow":3500,"gift":12,"baobao":1,"hp":682,"fight_obj":0,]),])

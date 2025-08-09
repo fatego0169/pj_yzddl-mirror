@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Form Background="main">
+    <Control Name="htmlview" Bounds="73,411,443,205" Flags="invisible;" />
+    <Button Name="btn_minimize" Bounds="683,327,39,43" Background="minimize" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_close" Bounds="722,327,39,43" Background="close" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_run" Bounds="560,554,176,58" Background="run" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_setting" Bounds="548,633,96,29" Background="setting" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_exit" Bounds="654,633,96,29" Background="exit" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_prev" Bounds="610,518,17,16" Background="prev" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_next" Bounds="664,518,17,16" Background="next" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_homepage" Bounds="56,333,95,30" Background="homepage" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_signin" Bounds="153,333,94,30" Background="signin" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_charge" Bounds="249,333,94,30" Background="charge" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_servicenter" Bounds="345,333,94,30" Background="servicenter" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Button Name="btn_forum" Bounds="441,333,95,30" Background="forum" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Anchor Name="anc_more" Bounds="473,384,40,16" Flags="no-clipping;" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;bold;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+    <Label Name="lab_domain_0" Bounds="575,410,145,20" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Label Name="lab_domain_1" Bounds="576,436,145,20" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Label Name="lab_domain_2" Bounds="576,461,145,20" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Label Name="lab_domain_3" Bounds="576,487,145,20" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FFFDE4AB" OutlineColor="#FF442D0B" />
+    <Label Name="lab_page" Bounds="622,515,46,20" Text="1/1" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+    <ProgressBar Name="pb" Bounds="65,638,460,17" Value="512" MaxValue="512" Progress="progress" />
+    <Label Name="lab_msg" Bounds="66,636,460,20" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+    <Label Name="lab_msg_prev" Bounds="73,617,447,20" Flags="invisible;" Text="" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:9;bold;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+    <Anchor Name="anc_manual_download" Bounds="423,656,52,18" Flags="no-clipping;enable-tooltip;" Text="手动下载" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;bold;underline;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+    <Anchor Name="anc_manual_update" Bounds="473,656,52,18" Flags="no-clipping;enable-tooltip;" Text="手动更新" TextFlags="center;" Font="name:微软雅黑,Microsoft YaHei,Arial;size:8;bold;underline;" Color="#FFFFFFFF" OutlineColor="#FF442D0B" />
+</Form>

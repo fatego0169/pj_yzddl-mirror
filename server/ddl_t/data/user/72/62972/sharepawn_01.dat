@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 62972
+IdSerial 1
+Pawns (["11":(["bind":0,"ap":40,"last":10099,"uid":"-","id":370341,"check_bind":1,"mlast":10099,]),"12":(["bind":0,"last":10099,"uid":"-","id":370374,"check_bind":1,"magdp":240,"mlast":10099,"dp":160,]),"06":(["bind":0,"last":10099,"uid":"-","id":370356,"check_bind":1,"mlast":10099,"magap":320,"dp":80,]),"05":(["bind":0,"last":10099,"uid":"-","id":370364,"check_bind":1,"magdp":140,"mlast":10099,"dp":210,]),"04":(["bind":0,"last":10099,"uid":"-","id":370361,"check_bind":1,"magdp":60,"mlast":10099,"dp":90,]),"03":(["bind":0,"last":10099,"uid":"-","id":370362,"check_bind":1,"magdp":80,"mlast":10099,"dp":120,]),"01":(["bind":0,"ap":400,"last":10099,"uid":"-","id":370349,"check_bind":1,"mlast":10099,]),"02":(["idx":35,"ap":350,"id":370328,"uid":"-","last":10099,"mlast":10099,]),])

@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 5210
+IdSerial 5
+Pawns (["03":(["idx":14,"uid":"-","id":330221,"amount":30,]),"02":(["idx":11,"uid":"-","id":330045,"amount":30,]),"01":(["idx":10,"uid":"-","id":330040,"amount":30,]),])

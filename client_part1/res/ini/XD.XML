@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<root>
+    <serv>
+        <domain href="http://go2game.com" queue="3" sleep="0" />
+        <domain href="ftp://patch.go2game.com" queue="4" sleep="0" />
+        <domain href="http://61.142.176.71" queue="5" sleep="0" />
+    </serv>
+    <ver>
+        <domain href="http://go2game.com" queue="1" sleep="0" />
+        <domain href="ftp://patch.go2game.com" queue="3" sleep="0" />
+        <domain href="http://61.142.176.71" queue="3" sleep="0" />
+    </ver>
+</root>

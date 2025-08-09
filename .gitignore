@@ -1,0 +1,26 @@
+﻿# 系统
+.DS_Store
+Thumbs.db
+
+# 日志 & 运行目录（你的大文件几乎都在这）
+*.log
+*.log.*
+runinfo/
+log/
+
+# 环境配置（请另外保留 .env.example）
+.env
+.env.*
+
+# 常见构建/缓存
+node_modules/
+dist/
+build/
+bin/
+obj/
+.vs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.dat

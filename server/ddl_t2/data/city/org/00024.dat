@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1573888272,])
+SaveDbase2 ([])
+Orgid 24
+Orgname "蓝雨战队"
+Orgcontent ""
+Masterid 5938
+Mastername "博士"
+RankData ([12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([1572079706:(["type":3,"data":({"博士","凉白开",}),]),1572079704:(["type":3,"data":({"博士","秦夕颜",}),]),1572079702:(["type":3,"data":({"博士","年爷",}),]),1572079700:(["type":3,"data":({"博士","老张",}),]),1572079697:(["type":3,"data":({"博士","冰雨",}),]),1572080196:(["type":2,"data":({"博士",}),]),1572079694:(["type":3,"data":({"博士","狄静",}),]),1572079691:(["type":3,"data":({"博士","彩秋姐姐",}),]),1572079688:(["type":3,"data":({"博士","豪情哥哥",}),]),1572079685:(["type":3,"data":({"博士","魔女猎人",}),]),1572080179:(["type":1,"data":({"博士","复仇5",}),]),])
+Total 1
+adv ""
+daily ""
+Members (["5938":(["rank":1,"family":200,"race":1,"desc":"","id":"baobaowuhao#2","time":1573888272,"name":"复仇5","level":23,]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([])

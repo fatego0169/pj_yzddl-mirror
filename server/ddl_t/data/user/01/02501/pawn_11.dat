@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2501
+IdSerial 11
+Pawns (["01":(["str":35,"large":10,"life":9959,"magapg":2616,"mpg":2800,"exp":0,"apg":1224,"dex":49,"ownerid":0,"elepoint":0,"mp":131,"pettype":22023,"friend":0,"name":"狮鹫害羞","spi":12,"cps":13,"spg":1900,"ele":({0,0,0,10,}),"npctype":0,"inte":50,"headc":0,"con":21,"skills":([]),"dodg":1746,"level":1,"bind":0,"hitg":1545,"magdpg":2288,"color":0,"hpg":3564,"charactor":13840,"gift":0,"MaxGrow":3500,"dpg":1456,"baobao":1,"fight_obj":0,"hp":219,]),"02":(["str":54,"magapg":1176,"apg":2352,"exp":0,"dex":20,"elepoint":0,"mp":62,"spg":1881,"cps":37,"spi":12,"npctype":0,"con":41,"level":1,"hitg":1818,"color":0,"magdpg":1648,"dpg":2156,"MaxGrow":3500,"gift":0,"hp":419,"life":9952,"large":10,"mpg":2772,"ownerid":0,"friend":0,"pettype":22023,"name":"狮鹫倔强","ele":({0,0,0,10,}),"inte":16,"headc":0,"dodg":1605,"skills":([]),"bind":0,"charactor":13813,"hpg":3564,"fight_obj":0,"baobao":1,]),])

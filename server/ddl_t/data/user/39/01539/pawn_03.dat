@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 1539
+IdSerial 3
+Pawns (["10":(["idx":31,"magdp":100,"hid":102001,"bind":0,"deadtime":1548352814,"dodge":100,"inited":1,"check_bind":1,"uid":"#32538#","id":380256,"RandomBuff2":"magdp","RandomBuff1":"dodge","=":5,]),"09":(["idx":30,"bind":2,"uid":"-","id":380235,"=":1,"amount":1,"strBind":1,]),"08":(["idx":29,"bind":2,"uid":"-","id":380046,"=":1,"amount":3,]),"07":(["bind":2,"idx":5,"=":1,"id":370992,"uid":"-","amount":5,]),"06":(["idx":22,"uid":"-","id":370640,"amount":1,]),"05":(["idx":9,"uid":"-","id":350411,]),"04":(["idx":12,"bind":2,"uid":"-","id":320031,"amount":28,]),"03":(["str":7,"bind":1,"dex":7,"backtitle":120041,"id":310807,"uid":"-",]),"02":(["idx":1,"hit":90,"mlast":6099,"bind":1,"last":6099,"uid":"-","id":310506,"backtitle":120041,"hp":120,]),"01":(["mlast":6099,"fronttitle":110311,"bind":1,"dodge":120,"last":6099,"uid":"-","id":310307,"backtitle":120541,"=":0,"QualityLv":8,"hp":160,]),])

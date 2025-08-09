@@ -1,0 +1,533 @@
+#!/bin/bash 
+
+#
+# 换 log 文件
+# 
+# 各个应用程序, 是否应该记录各自的启动时间 ?
+# 
+# =====================================
+# 用法
+
+# 1. 启动 各服务器服务器程序
+#    复制到游戏服务目录, 修改配置, 执行 ./start , 就可以启动服务器.
+#
+#    a. 无需加 nohup, 关闭终端不会导致本脚本, 以及脚本启动的程序被中断
+#    b. 至于是否加 &, 则根据 当前 ssh 会话是否还有别的作用自行决定
+#    c. 脚本会检查有没有重复启动
+#    
+#    
+#
+# 2. 停止各服务器和脚本
+#    有几个方法
+#    a.   将本文件 硬链接成文件 stop 执行 ./stop 
+#    b.   ps 查找本脚本, 然后 kill -TERM
+#    c.   或者 killall -TERM 本脚本的全路径名
+# 
+#    ( -INT -HUP 信号不能杀掉本脚本, 同时也不要用  -9 杀, -TERM 就好)
+#
+#
+# 3. 清理 log
+#    将本文件 硬链接成文件 clean, 然后执行 ./clean
+#
+#
+# 4. 换 log 文件
+#    gse, hub, datas 切换一次 log 文件, 避免 log 文件无限增长.
+# 
+#
+#
+
+# =====================================
+# 其他注意的地方
+
+# 1. 启动的脚本必须叫做 start
+#
+# 2. 问题: 这个脚本获取到gsepid, hubpid, dataspid , 其实是对应的 flog 的pid
+#    不过用来监视进程的死活, 还是可以的, 程序死了, 对应的 flog 也会退出.
+#
+#
+# 3. 脚本的执行 shell, 不能用 dash, 不支持 字符串 大小比较这个功能
+
+# =====================================
+# 其他信息
+#
+# 1. log 文件命名:
+#    时间是程序的启动时间, 目的是从文件名就可以知道 log 的启动时间, 加上文件修改时间代表最后时间
+#    那么 ll 就可以知道 log 的运行时间
+
+
+# 这几个进程的文件名, 可以带路径.
+hub=hub
+datas=datas
+gse=gse
+
+
+# log 文件限制 100M 大小, 200M 是 2097152000, 400M 是 4194304000
+# 超过了大小, 还没有换新文件, 则会截断到0字节, 重新开始写
+  hublog_limit=1048576000
+dataslog_limit=1048576000
+  gselog_limit=10485760000
+
+
+# 本 shell 输出控制 
+# 如果是 true 的话, 那么输出到文件, 否则输出到控制台.
+logto_file=true
+#logto_file=false
+
+logfile=start.log
+logfile_limit=10485760
+
+# runinfo 里面的 *.log.YYYY.MM.DD.HH_MM_SS 文件, 这么多天前的, 会被删除
+logkeepdays=5
+
+# 脚本执行控制
+# 多少秒钟执行一次检查
+check_interval=5
+
+# 多少次检查后, 检查一下本脚本的输出文件是否过大
+logcheck_interval=1000
+
+
+# 启动脚本, 必须叫这个名字
+startscriptname=start
+#========================================
+# 检查变量设置, 如果设置错误, 下面的脚本可能会错掉
+checkvar(){
+    local d=$
+    while [ -n "$1" ]; do
+        eval local v=$d$1
+        [ -z "$v" ] && { echo missing var "$1" ; exit; }
+        shift
+    done
+}
+
+checkvar logto_file logfile logfile_limit logkeepdays
+checkvar check_interval logcheck_interval
+checkvar gse datas hub gselog_limit dataslog_limit hublog_limit
+
+#========================================
+# 设置内部变量
+STARTTIME=`date +%Y-%m-%d-%H.%M.%S`
+
+#========================================
+# 检查 realpath 是否已经安装
+[ -z "`which realpath`" ] &&  {
+    echo "error, missing command: realpath"
+    echo "please install realpath (apt-get install realpath)"
+    exit
+}
+
+[ -z "`which flog`" ] &&  {
+    echo "error, missing command: flog"
+    echo "please install flog (apt-get install flog)"
+    exit
+}
+
+#========================================
+# 设置内部变量, 并且改变当前目录
+
+
+# 脚本文件名全路径名
+scriptfullname=`realpath $0`
+
+# 脚本路径
+scriptpath=${scriptfullname%/*}
+
+# 文件名
+scriptfile=${scriptfullname##*/}
+
+# 文件名, 不含扩展名部分
+scriptbase=${scriptfile%%.*}
+
+# 到脚本所在目录继续下面的执行. 避免下面的东西不正确
+cd $scriptpath
+
+#========================================
+# 继续设置内部变量
+
+# 设置各个应用程序的路径和全称, 以便执行的时候, 可以先 cd 到应用程序的目录中去
+# $1 appname $2 app file name
+setupapp()
+{
+    local d=$
+    local appfullname=`realpath $2`
+    local apppath=${appfullname%/*}
+
+    eval "${1}_fullname=$appfullname"
+    eval "${1}_path=$apppath"
+}
+
+
+
+#================================================
+# 将输出文件长度清0, 长度大于一定限度后, 请0
+resetoutput(){
+    [ "$logto_file" = "false" ] && return
+
+    # 目标文件如果太大, 则截断掉
+    [ -f $logfile ] && {
+        local size=$(stat -c%s $logfile) 
+        [ $size -gt $logfile_limit ] && {
+            exec 1>&-
+            echo 2>&-
+            mv $logfile runinfo/$logfile
+
+            exec 1<>$logfile
+            exec 2>&1
+        }
+    }
+}
+
+rediroutput()
+{
+    [ -f $logfile ] && mv $logfile runinfo/$loginfo
+
+    exec 1<>$logfile
+    exec 2>&1
+}
+
+#================================================
+# 清理 runinfo 中比较老的文件
+doclean(){
+    # 早过这个时间的 log 文件, 就是需要被清除掉的.
+    cleandate=`date -d "now -${logkeepdays} days" +%Y-%m-%d-%H.%M.%S`
+    local files=`ls $1/*.log.20??-??-??-??.??.??* 2>/dev/null`
+
+    [ -n "$files" ] &&
+    for f in $files; do
+        local fname=${f##*/}
+        local fdate=${fname##*.log.}
+
+        if [[ "$fdate" < "$cleandate" ]]; then
+            if rm "$f"; then
+                echo "$f deleted"
+            else
+                echo "$f delete failed"
+            fi
+        fi
+
+    done
+}
+
+
+#========================================
+# 停止程序
+dostop(){
+    changelogfilenames_whenneed
+
+    # 如果 datas 先退出, gse 就会等待 datas 恢复, 而不会响应 SIGINT     
+    killall -0 $gse_fullname 2>/dev/null && {
+        echo Try to stop gse
+        killall $* $gse_fullname 2>/dev/null
+        while killall -0 $gse_fullname 2>/dev/null; do
+            echo "killall $* $gse_fullname. If gse can not be killed, you should start datas first to save data"
+            killall $* $gse_fullname 2>/dev/null
+            sleep 2
+        done
+    }
+
+    killall -0 $datas_fullname 2>/dev/null && {
+        echo Try to stop datas
+        killall $* $gse_fullname 2>/dev/null
+        while killall -0 $datas_fullname 2>/dev/null; do 
+            echo killall $* $datas_fullname
+            killall $* $datas_fullname 2>/dev/null
+            sleep 1
+        done
+    }
+
+    killall -0 $hub_fullname 2>/dev/null && {
+        echo Try to stop hub
+
+        killall $* $hub_fullname 2>/dev/null
+        while killall -0 $hub_fullname 2>/dev/null; do 
+            echo killall $* $hub_fullname
+            killall $* $hub_fullname 2>/dev/null
+            sleep 1
+        done
+    }
+
+    echo All stopped
+    exit
+}
+
+# 请求老的脚本停止工作
+reqoldstop(){
+    # 如何找出本脚本, 自己之外的启动实例 ? 
+    # 找出的话, 则应该试图通过这个脚本去停止原来的脚本
+    local startf=$scriptpath/$startscriptname
+
+    local lines=`ps x`
+    local line=`echo "$lines" | grep -F "$startf"`
+  
+    if [ -n "$line" ]; then
+        # 不知道为什么, 不用 while, 结果就是不对
+        echo "$line" | while read oldpid other; do
+            kill -TERM $oldpid
+            echo "SIGTERM sent to old script (pid $oldpid) sent"
+            done
+    else
+        echo old script is not running
+    fi
+
+    exit
+}
+
+
+#================================================
+# 各个程序切换 log 文件 
+# 然后将各个程序的 log 搬到 runinfo, 然后给各个 flog 发送 SIGHUP
+# 切换 log
+# startapp 会设置 ${app}_starttime 和 ${app}_logswitches 给本函数使用
+doswitchlog(){
+    local d=$
+    # 将最新的 log 文件搬走, 同时改名
+    for app in ${gse##*/} ${datas##*/} ${hub##*/}; do
+        echo "app is $app"
+        eval local curlogfile=$d${app}_logfile
+        eval local newname=${curlogfile}-$d${app}_logswitches
+        eval local apppath=$d${app}_path
+        eval local pid=$d${app}_pid
+
+        echo "curlogfile $curlogfile newname $newname apppath $apppath"
+
+        local oldpwd=$PWD
+        cd "$apppath"
+
+        mv "$curlogfile" "$scriptpath/runinfo/$newname" 2>/dev/null
+
+        cd "$oldpwd"
+
+        [ -n "$pid" ] && kill -HUP $pid
+
+        # 更新索引值
+        local var=${app}_logswitches
+        eval  local value=$d$var
+        local newvalue=$(( $value + 1 ))
+        eval $var=$newvalue
+    done
+}
+
+changelogfilenames_whenneed(){
+    echo "还没有完成"
+}
+
+
+# 请求旧的脚本切换 log
+reqswitchlog(){
+    echo "还没有完成"
+}
+
+#================================================
+# 启动应用程序, 先 cd 到程序的目录, 然后使用程序的全路径来启动 (为了 kill, killall 可以利用全路径)
+# $1 程序名字 $2 core file dir 可以没有
+startapp(){
+    local DT=`date +%Y-%m-%d-%H.%M.%S`
+
+    local d=$
+    local app=$1
+    local logbase=${app##*/}.log
+    local log=${logbase}.$DT
+
+    #-----------------------
+    # 这两个变量给 switchlog 用, 必须记录下程序的启动时间, 以及当前的 log 是第几个
+    # (之后, stop 的时候, 也要检查  logindex, 如果不是 1, 也还需要继续改名)
+
+    # 这个程序的 起始 log 文件名, 附加名字的话, 放在后面, 这样的话, 和 clean 中找旧文件的代码可以兼容.
+    eval ${app}_logfile=$log
+
+    eval ${app}_logswitches=0
+    #-----------------------
+
+    eval local limit=$d${app}log_limit
+
+    if [ -n "$2" ]; then
+        local coredir=$2
+    else
+        local coredir=.
+    fi
+
+    [ -z "$app" -o -z "$log" -o -z "$limit" ] && { echo parameter error: startapp "$*"; exit; }
+
+    eval local appfullname=$d${app}_fullname
+    eval local apppath=$d${app}_path
+
+    # 到应用程序所在目录启动
+    local oldpwd=$PWD
+    cd "$apppath"
+
+    mv $coredir/core  "$scriptpath/runinfo/core_${app}_${DT}" 2>/dev/null
+    mv "${logbase}".* "$scriptpath/runinfo/" 2>/dev/null
+
+    [ $app = "gse" ] && { cd log; mv runtime.txt runtime-${DT}.txt; cd ..; }
+    
+    echo "to start $app      ($DT)"
+
+    # 启动 app
+    # flog 不用 -p, 因为 flog 退出不会删除 pid 文件, 有可能造成 pid 文件误指向后来的其他进程.
+    $appfullname 2>&1 | flog "$log" -l $limit &
+    cd "$oldpwd"
+
+    # 这个pid, 其实是后来启动的 flog 这个程序的
+    local pid=$!
+
+    [ -n "$pid" ] && {
+        # 做类似的工作 dataspid=$!
+        eval "${app}_pid=$pid"
+
+        # 等一等, 看看有没有启动就退出
+        if [ $app = gse ]; then
+            echo sleep 5
+        else
+            echo sleep 2
+        fi
+
+        kill -0 $pid || { echo "$app start failed. ($DT)"; exit; }
+        echo "$app started. pid: $pid. ($DT)"
+    }
+}
+
+
+startdatas(){
+    startapp datas
+}
+
+starthub(){
+    startapp hub
+}
+
+startgse(){
+    startapp gse BIN/core
+}
+ 
+
+getuniquepid(){
+    [ -z "$1" ] && { echo missing param; exit; }
+    local res=`pgrep $1`
+    [ -n "$res" ] && [ "`echo "$res" | wc -l`" = 1 ] && { echo $res; return 0; }
+    return 1
+}
+
+# 检查 进程是否还存在, 不存在了, 就重新启动
+# 参数 $1 要检查的进程
+check(){
+    local d=$
+    eval local pid=$d${1}_pid
+    eval local start=start$d$1
+
+    kill -0 $pid 2>/dev/null || { 
+        echo "FOUND: $1 quit `(date +%Y-%m-%d-%H.%M.%S)`"
+        $start
+    }
+}
+
+#================================================
+# 监视子进程, 如果死掉, 就重新启动
+run_monitor(){
+    echo
+    echo =======================================================
+    echo "monitor started pid $$, at `date +%Y-%m-%d-%H.%M.%S`"
+    echo =======================================================
+    echo "gse: $gse_fullname   datas: $datas_fullname   hub: $hub_fullname"
+
+    # 控制信号  SIGHUP 是 1. SIGINT 是 2
+    trap 'echo SIGHUP Captured;' 1
+    trap 'echo SIGINT Captured;' 2
+    
+    # 15 TERM 信号, 停止所有进程, 自己也退出
+    trap "echo SIGTERM Captured, close all app; dostop" 15
+
+    # SIGURG 缺省是被进程忽略掉的, 用这个是不是安全一点 ?
+    trap "echo SIGURG Captured, close all app; dostop" 23
+
+
+    [ ! -d runinfo ] && mkdir runinfo
+
+    datas_pid=`getuniquepid $datas_fullname` || startdatas 
+      hub_pid=`getuniquepid $hub_fullname`   || starthub
+      gse_pid=`getuniquepid $gse_fullname`   || startgse
+
+    rediroutput
+
+    # 所有的程序都启动完毕之后, 才接收这个 log 切换信号
+    # SIGWINCH 缺省是被进程忽略掉的, 用这个是不是安全一点 ?
+    trap "echo SIGWINCH Captured, switch log file; doswitchlog" 28
+
+
+    echo =======================================================
+    echo "monitor started pid $$, at `date +%Y-%m-%d-%H.%M.%S`"
+    echo =======================================================
+    echo "gse: $gse_fullname   datas: $datas_fullname   hub: $hub_fullname"
+
+    while true; do
+        echo "mypid $$ gse_pid $gse_pid datas_pid $datas_pid hub_pid $hub_pid (`date +%Y-%m-%d-%H.%M.%S`)"
+
+        check gse
+        check datas
+        check hub
+
+        sleep $check_interval
+        count=$(($count + 1 ))
+
+        # 避免 log文件太大
+        [ $count -gt $logcheck_interval ] && { resetoutput; count=0; }
+    done
+}
+
+#================================================
+
+# 检查是否当作 stop 运行. 本脚本名字是stop , 或者带一个参数 stop 的话, 作为 stopper 来用.
+# 可以用 ./stop  或 ./stop -9 或 ./start stop -INT 之类的格式来运行
+[ "$scriptbase" = "stop" ] && {
+    reqoldstop
+    exit
+}
+
+
+[ "$scriptbase" = "clean" ] && {
+    doclean 
+    exit
+}
+
+
+# 当作启动器执行的话, 名字必须叫做 $startscriptname
+[ "$scriptbase" != "$startscriptname" ] && {
+    echo "use as a start script, name is not 'start', quit."
+    exit
+}
+
+# 如果当前不是用绝对路径启动, 那么改成用绝对路径启动.
+[ "$0" != "$scriptfullname" ] && {
+    "$scriptfullname" $* &
+    exit
+}
+
+setupapp gse $gse
+setupapp hub $hub
+setupapp datas $datas
+
+
+#, 只能有一个实例
+ensure1instance(){
+    # 如何找出本脚本, 自己之外的启动实例 ? 
+    # 找出的话, 则应该试图通过这个脚本去停止原来的脚本
+    local startf=$scriptpath/$startscriptname
+    local lines=`ps x`
+    local line=`echo "$lines" | grep -F "$startf"` 
+
+    if [ -n "$line" ]; then
+        # 不知道为什么, 不用 while, 结果就是不对
+        # echo + while 得到的是子 shell, 子 shell 退出并无意义
+        while read oldpid other; do
+            [ "$oldpid" != $$ ] && {
+                echo "older instance is running (pid $oldpid), quit."
+                exit
+            }
+        done < <(echo "$line")
+    fi
+}
+
+ensure1instance
+
+STARTTIME=`date +%Y-%m-%d-%H.%M.%S`
+run_monitor
+

@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 76221
+IdSerial 1
+Pawns (["25":(["bind":0,"uid":"-","id":350414,"check_bind":1,]),"20":(["bind":0,"check_bind":1,"id":350414,"uid":"-",]),"19":(["bind":0,"check_bind":1,"id":350414,"uid":"-",]),"13":(["bind":0,"idx":20,"check_bind":1,"id":350414,"uid":"-",]),"14":(["bind":0,"check_bind":1,"id":350414,"uid":"-",]),"07":(["bind":0,"uid":"-","id":350414,"check_bind":1,]),"01":(["bind":0,"idx":19,"check_bind":1,"id":350414,"uid":"-",]),"02":(["bind":0,"uid":"-","id":350414,"check_bind":1,]),"08":(["bind":0,"check_bind":1,"id":350414,"uid":"-",]),])

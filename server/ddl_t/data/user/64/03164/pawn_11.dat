@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 3164
+IdSerial 11
+Pawns (["02":(["str":60,"magapg":2592,"apg":1284,"dex":33,"mp":80,"spg":1976,"cps":21,"spi":17,"con":29,"level":1,"hitg":1380,"magdpg":2288,"color":0,"MaxGrow":3500,"dpg":1712,"hp":299,"life":10953,"large":10,"mpg":2716,"ownerid":3164,"pettype":22005,"friend":100,"name":"斯克里登战士宝宝","ele":({10,0,0,0,}),"inte":20,"headc":0,"skills":([]),"dodg":1728,"bind":0,"hpg":3492,"charactor":13816,"baobao":1,]),"03":(["str":36,"magapg":2160,"apg":1212,"dex":35,"mp":172,"spg":1843,"cps":11,"spi":60,"con":16,"level":1,"hitg":1500,"magdpg":2222,"color":0,"MaxGrow":3500,"dpg":1744,"hp":167,"life":10959,"large":10,"mpg":3384,"ownerid":3164,"pettype":22005,"friend":100,"name":"斯克里登战士宝宝","ele":({10,0,0,0,}),"inte":22,"headc":0,"skills":([]),"dodg":1674,"bind":0,"hpg":2800,"charactor":13842,"baobao":1,]),])

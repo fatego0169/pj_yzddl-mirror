@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2757
+IdSerial 1
+Pawns (["10":(["petEgg.petId":22003,"petEgg.eggName":"长耳兔宝宝宠物蛋","petEgg.timeHatch":120,"id":370945,"uid":"-","petEgg.petData":(["str":17,"cps":23,"spi":41,"dex":26,"inte":42,"name":"长耳兔宝宝","con":31,]),]),"02":(["id":370062,"uid":"-",]),"03":(["id":330012,"uid":"-","amount":1,]),"04":(["id":370035,"uid":"-","amount":30,]),"05":(["bind":2,"id":320031,"uid":"-","amount":30,]),"06":(["bind":2,"=":1,"id":371003,"uid":"-","amount":1,]),"07":(["id":370640,"uid":"-","amount":1,]),"08":(["id":370076,"uid":"-","amount":1,]),"01":(["bind":2,"id":370555,"uid":"-",]),"09":(["id":370353,"uid":"-","last":10099,"mlast":10099,"dp":40,"magap":160,]),])

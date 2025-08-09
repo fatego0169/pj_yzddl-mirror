@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2717
+IdSerial 11
+Pawns (["02":(["str":40,"large":10,"life":8957,"magapg":1274,"mpg":3060,"apg":2940,"dex":30,"ownerid":2717,"mp":87,"friend":600,"pettype":22017,"name":"剑齿虎","spg":1880,"spi":20,"cps":40,"ele":({0,5,5,0,}),"npctype":0,"inte":20,"headc":0,"con":30,"dodg":1584,"skills":(["10701":(/1,0,/),"10901":(/1,0,/),]),"level":1,"bind":1,"hitg":2024,"color":0,"magdpg":1692,"hpg":3876,"charactor":13823,"MaxGrow":3500,"dpg":2544,"gift":0,"baobao":1,"fight_obj":0,"hp":310,]),"01":(["str":28,"large":10,"life":7955,"magapg":1140,"mpg":2604,"apg":2024,"dex":32,"ownerid":2717,"mp":158,"friend":2300,"pettype":22013,"name":"野猪人宝宝","spi":42,"cps":11,"spg":1805,"ele":({0,0,10,0,}),"inte":34,"headc":0,"con":33,"dodg":1872,"skills":(["10101":(/1,0,/),]),"level":1,"bind":1,"hitg":1350,"color":0,"magdpg":1712,"charactor":13841,"hpg":3888,"dpg":2160,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":340,]),])

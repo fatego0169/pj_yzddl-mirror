@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 7930
+IdSerial 2
+Pawns (["03":(["bind":0,"uid":"-","id":350417,"check_bind":1,]),"01":(["idx":48,"uid":"-","id":370802,"=":1,"amount":3,]),"02":(["petEgg.petId":22021,"bind":2,"petEgg.timeHatch":240,"petEgg.eggName":"绑定的牛头怪宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["bind":1,"str":34,"spi":23,"cps":33,"inte":25,"dex":33,"con":32,"name":"牛头怪宝宝",]),]),])

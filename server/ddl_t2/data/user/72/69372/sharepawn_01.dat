@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 69372
+IdSerial 1
+Pawns (["11":(["petEgg.petId":22003,"petEgg.eggName":"长耳兔宝宝宠物蛋","petEgg.timeHatch":240,"id":370945,"uid":"-","petEgg.petData":(["str":71,"cps":10,"spi":18,"dex":46,"inte":21,"name":"长耳兔宝宝","con":14,]),]),"05":(["bind":1,"ap":120,"last":8099,"uid":"-","id":311303,"backtitle":120031,"=":0,"magdp":40,"mlast":8099,"QualityLv":4,"fronttitle":110111,]),"04":(["uid":"-","id":360003,"amount":1,]),"03":(["uid":"-","id":330014,"amount":28,]),"02":(["uid":"-","id":330013,"amount":1,]),"06":(["mp":40,"magdp":10,"id":310601,"uid":"-","last":8099,"mlast":8099,]),])

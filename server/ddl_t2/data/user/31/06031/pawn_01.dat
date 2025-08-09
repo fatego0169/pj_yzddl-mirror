@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6031
+IdSerial 1
+Pawns (["10":(["bind":1,"idx":54,"dodge":105,"last":6099,"uid":"-","id":310306,"backtitle":120491,"=":0,"QualityLv":7,"mlast":6099,"hp":140,"fronttitle":110061,]),"08":(["bind":2,"idx":11,"id":370618,"uid":"-","amount":30,]),"07":(["idx":6,"uid":"-","id":370035,"amount":30,]),"06":(["bind":2,"uid":"-","id":320009,"amount":30,]),"05":(["bind":2,"uid":"-","id":320009,"amount":30,]),"04":(["bind":2,"idx":4,"id":320009,"uid":"-","amount":30,]),"03":(["bind":2,"uid":"-","id":320004,"amount":30,]),"02":(["bind":2,"idx":1,"id":320004,"uid":"-","amount":30,]),"01":(["idx":1,"bind":2,"uid":"-","id":320004,"amount":30,]),"09":(["fronttitle":110031,"product":"夜下蛙鸣","backtitle":120831,"last":10099,"QualityLv":8,"magap":360,"dp":90,"idx":44,"mlast":10099,"bind":1,"EqStrMp":(["dp":87,"magap":372,]),"=":1,"check_bind":1,"id":311506,"uid":"-","EqStrLv":7,]),])

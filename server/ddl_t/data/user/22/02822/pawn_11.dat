@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2822
+IdSerial 11
+Pawns (["01":(["str":22,"life":7955,"large":10,"magapg":1284,"mpg":2772,"apg":2400,"dex":51,"ownerid":2822,"mp":110,"friend":200,"pettype":22004,"name":"哥布林勇敢","spg":1710,"cps":38,"spi":15,"ele":({0,0,10,0,}),"inte":37,"headc":0,"con":17,"dodg":1530,"skills":([]),"level":1,"bind":0,"hitg":2014,"color":0,"magdpg":1712,"charactor":13824,"hpg":3744,"dpg":2090,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":179,]),])

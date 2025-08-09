@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 2939
+IdSerial 4
+Pawns (["01":(["idx":211,"dex":7,"fronttitle":110261,"bind":2,"int":7,"EqStrMp":(["str":0,"cps":0,"spi":0,"int":4,"dex":4,"con":0,]),"product":"永恒の无双","=":1,"check_bind":1,"backtitle":120871,"id":311005,"uid":"-","QualityLv":7,"EqStrLv":4,]),"02":(["idx":24,"uid":"-","id":330012,"amount":20,]),])

@@ -1,0 +1,4 @@
+#/inh/user/sharepawn.c
+IdNumber 70834
+IdSerial 1
+Pawns (["21":(["magdp":137,"mlast":10099,"hid":102101,"fronttitle":110012,"bind":1,"last":10099,"uid":"#114799#","id":311607,"backtitle":120151,"=":2,"QualityLv":11,"dp":275,]),"18":(["idx":2,"magdp":80,"mlast":8099,"bind":1,"mp":320,"backtitle":120651,"id":310608,"uid":"-","last":8099,]),"17":(["idx":15,"addfronttitle":({110451,}),"spi":16,"mlast":10099,"dodge":28,"EqStrMp":([]),"ap":16,"last":10099,"uid":"-","id":346031,"=":1,"QualityLv":5,"init":1,"EqStrLv":0,]),"16":(["str":8,"idx":4,"cps":8,"fronttitle":110151,"bind":1,"=":0,"backtitle":120601,"id":310808,"uid":"-","QualityLv":8,]),"23":(["idx":7,"str":13,"dex":13,"hid":102101,"fronttitle":110181,"bind":1,"uid":"#117860#","id":311109,"=":3,"QualityLv":10,]),"22":(["idx":1,"mlast":6099,"hid":102101,"fronttitle":110032,"bind":1,"last":6099,"uid":"#113467#","id":310407,"backtitle":121141,"=":2,"QualityLv":11,"speed":275,]),])

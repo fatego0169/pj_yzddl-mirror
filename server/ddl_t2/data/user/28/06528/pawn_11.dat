@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6528
+IdSerial 11
+Pawns (["01":(["life":8951,"large":10,"str":25,"magapg":1744,"mpg":2828,"apg":1140,"dex":60,"ownerid":6528,"mp":135,"pettype":22001,"name":"毛毛虫轻浮","spg":1862,"cps":18,"spi":29,"ele":({0,0,0,10,}),"inte":35,"headc":0,"con":13,"level":1,"dodg":1854,"skills":([]),"hitg":1350,"bind":0,"color":0,"magdpg":2002,"charactor":13809,"hpg":3600,"dpg":2208,"MaxGrow":3500,"baobao":1,"hp":139,]),])

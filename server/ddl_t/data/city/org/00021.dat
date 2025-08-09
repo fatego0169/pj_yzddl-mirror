@@ -1,0 +1,23 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1571025600,])
+SaveDbase2 (["orgnpcid":(["25027":12859154,"25022":12859156,]),])
+Orgid 21
+Orgname "竿炮么"
+Orgcontent ""
+Masterid 3845
+Mastername "溯丶"
+RankData ([12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([1570082391:(["type":1,"data":({"溯丶","芥末灬奶茶",}),]),])
+Total 11
+adv ""
+daily ""
+Members (["3970":(["rank":12,"family":200,"race":1,"desc":"","id":"s64654535","time":1564238830,"name":"扑街丶魔剑","level":39,]),"2120":(["rank":12,"family":210,"race":1,"desc":"","id":"ren333","time":1570854874,"name":"大斧头","level":62,]),"3843":(["rank":12,"family":212,"race":1,"desc":"","id":"z64654535","time":1570090051,"name":"芥末灬奶茶","level":90,]),"2518":(["rank":12,"family":120,"race":1,"desc":"","id":"ren666","time":1570854673,"name":"大奶爸","level":60,]),"2517":(["rank":12,"family":120,"race":1,"desc":"","id":"ren777","time":1570854772,"name":"圣言师","level":60,]),"3845":(["exp":560,"family":221,"race":1,"time":1570090053,"level":90,"rank":1,"desc":"","id":"j546669043","name":"溯丶",]),"3971":(["rank":12,"family":200,"race":1,"desc":"","id":"q64654535","time":1564153126,"name":"扑街丶魔铠","level":39,]),"3972":(["rank":12,"family":100,"race":1,"desc":"","id":"d64654535","time":1564238860,"name":"扑街丶元素","level":39,]),"2504":(["rank":12,"family":110,"race":1,"desc":"","id":"ren555","time":1570854581,"name":"大咒术师","level":60,]),"1079":(["rank":12,"family":210,"race":1,"desc":"","id":"ren147","time":1570855242,"name":"BOSS","level":63,]),"3973":(["rank":12,"family":200,"race":1,"desc":"","id":"w64654535#5","time":1564153378,"name":"扑街丶狂战","level":35,]),])
+Joins ([])
+skilllist ({})
+org_npc_map ([])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([3:(["type":210130,"tasknpc":([21046:1,21041:1,21039:1,21038:1,]),"team":1,"score":30,"basecash":10,]),2:(["type":210120,"mapid":404,"x":95,"y":68,"team":1,"score":20,"basecash":10,]),1:(["type":210110,"mapid":400,"x":203,"y":90,"itemid":370990,"team":1,"score":20,"basecash":10,]),])

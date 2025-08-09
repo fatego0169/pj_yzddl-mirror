@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6030
+IdSerial 3
+Pawns (["09":(["idx":16,"bind":0,"uid":"-","id":350411,"check_bind":1,]),"08":(["idx":15,"bind":0,"uid":"-","id":350411,"check_bind":1,]),"07":(["idx":14,"bind":0,"uid":"-","id":350411,"check_bind":1,]),"06":(["idx":20,"uid":"-","id":350905,]),"01":(["magdp":56,"fronttitle":110091,"mp":225,"product":"丶寻找","backtitle":120011,"last":8099,"QualityLv":5,"idx":32,"mlast":8099,"bind":1,"EqStrMp":0,"=":1,"check_bind":1,"id":310602,"uid":"-","EqStrLv":0,]),"02":(["idx":33,"spi":15,"dex":15,"hid":102101,"fmcolor":3,"fronttitle":110311,"fmquality":11,"EqStrMp":0,"=":3,"backtitle":0,"id":400809,"uid":"#58962#","QualityLv":11,"EqStrLv":0,]),"03":(["idx":36,"uid":"-","id":350909,]),"04":(["idx":31,"uid":"-","id":350911,]),"05":(["idx":29,"fmcolor":1,"fronttitle":110221,"bind":0,"fmquality":8,"EqStrMp":0,"=":1,"check_bind":1,"backtitle":120871,"id":400706,"uid":"-","QualityLv":8,"hp":360,"dp":90,"EqStrLv":0,]),])

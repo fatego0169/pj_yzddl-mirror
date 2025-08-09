@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Root>
+    <Image Name="main" File="main/back.png" />
+    <Group Name="minimize">
+        <Image File="main/minimize.hover.png" For="mouseover;" />
+    </Group>
+    <Group Name="close">
+        <Image File="main/close.hover.png" For="mouseover;" />
+    </Group>
+    <Group Name="run">
+        <Image File="main/run.hover.png" For="mouseover;" />
+        <Image File="main/run.disabled.png" For="disabled;" />
+    </Group>
+    <Group Name="setting">
+        <Image File="main/set.hover.png" For="mouseover;" />
+    </Group>
+    <Group Name="exit">
+        <Image File="main/exit.hover.png" For="mouseover;" />
+    </Group>
+    <Image Name="prev" File="main/arrow-left.png" />
+    <Image Name="next" File="main/arrow-right.png" />
+    <Group Name="homepage">
+        <Image File="main/homepage.hover.png" For="mouseover;" />
+    </Group>
+    <Group Name="signin">
+        <Image File="main/signin.hover.png" For="mouseover;" />
+    </Group>
+    <Group Name="charge">
+        <Image File="main/charge.hover.png" For="mouseover;" />
+    </Group>
+    <Group Name="servicenter">
+        <Image File="main/servicenter.hover.png" For="mouseover;" />
+    </Group>
+    <Group Name="forum">
+        <Image File="main/forum.hover.png" For="mouseover;" />
+    </Group>
+    <CombinedImage Name="progress" Dir="horizontal">
+        <Image File="main/pb.png" Bounds="0,0,8,17" />
+        <Image File="main/pb.png" Bounds="8,0,48,17" />
+        <Image File="main/pb.png" Bounds="56,0,8,17" />
+    </CombinedImage>
+</Root>

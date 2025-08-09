@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6073
+IdSerial 11
+Pawns (["02":(["str":31,"life":7955,"large":10,"magapg":1128,"mpg":3052,"apg":1520,"dex":37,"ownerid":6073,"mp":129,"friend":1500,"pettype":22043,"name":"欧格宝宝","spg":1957,"cps":26,"spi":19,"ele":({0,0,10,0,}),"inte":42,"headc":0,"con":25,"dodg":1638,"skills":(["10901":(/1,0,/),]),"level":1,"bind":0,"hitg":1620,"color":0,"magdpg":2472,"charactor":13803,"hpg":3924,"dpg":2354,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":260,]),"01":(["str":14,"large":10,"life":7954,"magapg":1104,"mpg":2604,"apg":1664,"dex":30,"ownerid":6073,"mp":166,"friend":1000,"pettype":22043,"name":"欧格宝宝","spi":43,"cps":38,"spg":1908,"ele":({0,0,10,0,}),"inte":37,"headc":0,"con":18,"dodg":2052,"skills":(["10901":(/1,0,/),]),"level":1,"bind":0,"hitg":1380,"color":0,"magdpg":2024,"charactor":13822,"hpg":3240,"dpg":2400,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":188,]),])

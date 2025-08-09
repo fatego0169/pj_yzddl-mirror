@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 6683
+IdSerial 1
+Pawns (["01":(["bind":2,"uid":"-","id":320031,"amount":30,]),"02":(["bind":2,"id":360061,"uid":"-",]),"03":(["y":42,"x":58,"z":403,"bind":2,"uid":"-","id":370090,]),"04":(["bind":2,"z":404,"x":15,"y":25,"idx":17,"id":370090,"uid":"-",]),"06":(["idx":11,"petEgg.petId":22071,"petEgg.timeHatch":120,"petEgg.eggName":"蘑菇宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":32,"spi":35,"cps":38,"inte":18,"dex":40,"con":17,"name":"蘑菇宝宝",]),]),"07":(["petEgg.petId":22003,"idx":11,"petEgg.eggName":"长耳兔宝宝宠物蛋","petEgg.timeHatch":120,"id":370945,"uid":"-","petEgg.petData":(["str":50,"cps":18,"spi":23,"dex":34,"inte":35,"name":"长耳兔宝宝","con":20,]),]),"08":(["bind":2,"=":1,"id":380235,"uid":"-","amount":1,"strBind":1,]),"09":(["idx":2,"bind":2,"uid":"#242535#","id":380290,"=":4,"hid":102001,]),])

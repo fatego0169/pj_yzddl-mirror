@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4394
+IdSerial 11
+Pawns (["04":(["str":24,"life":7950,"large":10,"magapg":2184,"mpg":2716,"apg":1236,"dex":58,"ownerid":4394,"mp":80,"friend":1200,"pettype":22004,"name":"哥布林宝宝","spg":1767,"cps":13,"spi":26,"ele":({0,0,10,0,}),"inte":11,"headc":0,"con":48,"dodg":1782,"skills":(["10901":(/1,0,/),]),"level":1,"bind":0,"hitg":1350,"color":0,"magdpg":2266,"charactor":13815,"hpg":3636,"dpg":1520,"MaxGrow":3500,"baobao":1,"fight_obj":0,"hp":489,]),"01":(["life":7952,"large":10,"str":17,"magapg":1128,"mpg":2856,"apg":2520,"dex":32,"ownerid":4394,"mp":145,"friend":0,"pettype":22013,"name":"野猪人宝宝","spg":1890,"cps":19,"spi":29,"ele":({0,0,10,0,}),"inte":40,"headc":0,"con":43,"level":1,"dodg":1590,"skills":([]),"hitg":1710,"bind":0,"color":0,"magdpg":2222,"charactor":13831,"hpg":3924,"dpg":1664,"MaxGrow":3500,"baobao":1,"hp":440,"fight_obj":0,]),])

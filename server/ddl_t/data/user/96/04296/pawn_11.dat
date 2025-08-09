@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4296
+IdSerial 11
+Pawns (["02":(["str":70,"magapg":2280,"apg":1104,"dex":40,"mp":60,"spi":15,"cps":30,"spg":1620,"con":14,"level":1,"hitg":1500,"magdpg":2024,"color":0,"MaxGrow":3500,"dpg":1664,"hp":148,"large":10,"life":7955,"mpg":3312,"ownerid":4296,"pettype":22004,"friend":200,"name":"70L","ele":({0,0,10,0,}),"inte":11,"headc":0,"skills":([]),"dodg":2071,"bind":0,"hpg":3024,"charactor":13833,"fight_obj":0,"baobao":1,]),])

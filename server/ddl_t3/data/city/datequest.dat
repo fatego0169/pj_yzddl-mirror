@@ -1,0 +1,5 @@
+#/sys/task/datequest.cpp
+SaveDatabase (["savetime":1610046000,])
+SaveDbase2 ([])
+iDay 8
+DayQuest ([50:(["arg":({0,}),"target":3,"title":521650,"content":521651,]),20:(["arg":({0,}),"target":3,"title":520600,"content":520601,]),30:(["arg":({0,}),"target":5,"title":520300,"content":520301,]),])

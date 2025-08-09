@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 7434
+IdSerial 1
+Pawns (["13":(["idx":1,"spi":7,"fronttitle":110231,"bind":1,"int":7,"product":"月亮城大王","EqStrMp":0,"=":1,"check_bind":1,"backtitle":120901,"id":310905,"uid":"-","QualityLv":7,"EqStrLv":0,]),"12":(["str":7,"idx":36,"fronttitle":110291,"bind":1,"int":7,"product":"月亮城大王","EqStrMp":0,"=":1,"check_bind":1,"backtitle":120041,"id":310905,"uid":"-","QualityLv":7,"EqStrLv":0,]),"01":(["idx":9,"bind":2,"uid":"-","id":370555,]),"02":(["idx":7,"bind":2,"usetime":2,"uid":"#101145#","id":380204,"=":4,"hid":102101,]),"07":(["idx":7,"cps":12,"con":12,"hid":102101,"fronttitle":110172,"bind":1,"=":2,"backtitle":121011,"id":311107,"uid":"#128585#","QualityLv":10,]),])

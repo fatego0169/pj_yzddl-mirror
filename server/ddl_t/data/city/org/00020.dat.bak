@@ -1,0 +1,26 @@
+#/npc/std/org.c
+SaveDatabase (["savetime":1564329647,])
+SaveDbase2 (["orgnpcid":(["25027":12859567,"25022":12859569,]),])
+Orgid 20
+Orgname "鈤炮么"
+Orgcontent ""
+Masterid 3844
+Mastername "粟丶"
+RankData ([12:(["dailymessage":0,"chat":1,"listen":1,"offlisten":0,"raise":0,"orgmessage":0,"cannelad":0,"ad":0,"demote":0,"remove":0,"invite":0,"name":"普通会员","ofichat":0,]),1:(["dailymessage":1,"chat":1,"listen":1,"offlisten":1,"raise":1,"orgmessage":1,"cannelad":1,"ad":1,"demote":1,"remove":1,"invite":1,"name":"会长","ofichat":1,]),])
+Record ([1563711224:(["type":2,"data":({"大斧头",}),]),1563711201:(["type":2,"data":({"扑街丶魔剑",}),]),1563711186:(["type":2,"data":({"扑街丶狂战",}),]),1563711196:(["type":2,"data":({"溯丶",}),]),1563711168:(["type":2,"data":({"大奶爸",}),]),1563711290:(["type":2,"data":({"扑街丶魔铠",}),]),1563711268:(["type":2,"data":({"扑街丶元素",}),]),1563711252:(["type":2,"data":({"圣言师",}),]),1563711244:(["type":2,"data":({"大咒术师",}),]),])
+Total 1
+adv ""
+daily ""
+openmap 1
+Members (["3844":(["exp":20,"family":112,"race":1,"time":0,"level":90,"rank":1,"desc":"","id":"z546669043","name":"粟丶",]),])
+Joins ([])
+Exp 20
+Level 1
+skilllist ({})
+org_npc_map ([25022:(["exp":0,"dayexp":0,"level":1,]),])
+org_npc_rightmap ([])
+wish_map ({})
+wish_map_list ([])
+wish_bounds ([])
+wish_bounds_record ({})
+taskmap ([8:(["type":210180,"proctecnpc":21057,"team":2,"score":50,"basecash":15,"accpetnpc":21045,]),7:(["type":210170,"team":2,"score":100,"basecash":15,]),6:(["pk":1,"tasknpc":([25022:1,25021:1,]),"team":2,"score":100,"orgid":19,"orgname":"艹茓","type":210160,"reducescore":500,"basecash":25,]),5:(["pk":1,"team":2,"score":100,"orgid":10,"orgname":"贪玩一族","type":210150,"reducescore":500,"basecash":20,]),4:(["pk":1,"itemid":370989,"team":2,"score":100,"orgid":18,"orgname":"约炮会","type":210140,"reducescore":500,"basecash":25,]),3:(["type":210130,"tasknpc":([21042:1,21044:1,21157:1,21038:1,]),"team":1,"score":30,"basecash":10,]),2:(["type":210120,"mapid":403,"x":53,"y":30,"team":1,"score":20,"basecash":10,]),1:(["type":210110,"mapid":412,"x":125,"y":55,"itemid":370990,"team":1,"score":20,"basecash":10,]),])

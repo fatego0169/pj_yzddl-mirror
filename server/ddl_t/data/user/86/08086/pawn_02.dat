@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 8086
+IdSerial 2
+Pawns (["07":(["petEgg.petId":22071,"petEgg.timeHatch":120,"petEgg.eggName":"蘑菇宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":35,"spi":36,"cps":39,"inte":24,"dex":25,"con":21,"name":"蘑菇宝宝",]),]),"06":(["petEgg.petId":22071,"petEgg.timeHatch":120,"petEgg.eggName":"蘑菇宝宝宠物蛋","uid":"-","id":370945,"petEgg.petData":(["str":36,"spi":36,"cps":26,"inte":39,"dex":11,"con":32,"name":"蘑菇宝宝",]),]),"05":(["magdp":120,"id":370370,"uid":"-","last":10099,"mlast":10099,"dp":80,]),"04":(["idx":206,"EqStrMp":(["magdp":30,"dp":20,]),"magdp":60,"id":370070,"uid":"-","last":8713,"mlast":10099,"dp":40,"EqStrLv":1,]),"03":(["bind":2,"id":350910,"uid":"-",]),"02":(["bind":1,"ap":40,"backtitle":120041,"id":311401,"uid":"-","last":10099,"mlast":10099,]),"01":(["last":10099,"uid":"-","id":310202,"magdp":60,"mlast":10099,"dp":40,]),])

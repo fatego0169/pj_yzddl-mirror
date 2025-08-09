@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 4412
+IdSerial 1
+Pawns (["16":(["uid":"-","id":370182,]),"11":(["id":370640,"uid":"-","amount":20,]),"12":(["bind":2,"id":380013,"uid":"-","amount":6,]),"13":(["bind":2,"id":370555,"uid":"-",]),"14":(["bind":2,"id":350920,"uid":"-",]),"15":(["id":370640,"uid":"-","amount":20,]),"10":(["bind":2,"id":320031,"uid":"-","amount":30,]),"01":(["id":330219,"uid":"-","amount":1,]),"02":(["cps":5,"fmcolor":1,"fronttitle":110031,"bind":0,"int":5,"fmquality":5,"EqStrMp":0,"=":1,"check_bind":1,"backtitle":120031,"id":401002,"uid":"-","QualityLv":5,"EqStrLv":0,]),"03":(["id":330210,"uid":"-","amount":5,]),"04":(["id":330220,"uid":"-","amount":2,]),"05":(["id":370863,"uid":"-","amount":1,]),"06":(["id":370834,"uid":"-","amount":1,]),"07":(["id":330218,"uid":"-","amount":1,]),"08":(["id":330214,"uid":"-","amount":6,]),"09":(["bind":2,"usetime":3,"=":4,"id":380204,"uid":"#317#","hid":102101,]),])

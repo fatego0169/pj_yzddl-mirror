@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Root>
+    <Domain id="1" ip0="147.182.249.129" port0="8000" valid="1" wdes="" desc="海外" ip1="147.182.249.129" port1="8000">
+        <Serversgroup id="1" ip0="147.182.249.129" port0="8000" desc="海外" ip1="147.182.249.129" port1="8000">
+            <line id="1" ip0="147.182.249.129" port0="8000" desc="1线服务器" ip1="147.182.249.129" port1="8000" />
+        </Serversgroup>
+    </Domain>
+</Root>

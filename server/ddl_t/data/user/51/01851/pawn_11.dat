@@ -1,0 +1,4 @@
+#/inh/user/pawn.c
+IdNumber 1851
+IdSerial 11
+Pawns (["01":(["str":15,"magapg":1212,"apg":2328,"dex":47,"mp":112,"spg":1962,"cps":22,"spi":43,"con":43,"level":1,"hitg":2033,"color":0,"magdpg":2090,"dpg":1568,"MaxGrow":3500,"hp":438,"life":7955,"large":10,"mpg":2604,"ownerid":1851,"pettype":22021,"friend":300,"name":"牛头怪宝宝","ele":({10,0,0,0,}),"inte":10,"headc":0,"dodg":1410,"skills":(["10501":(/1,0,/),]),"bind":0,"charactor":13831,"hpg":3240,"baobao":1,"fight_obj":0,]),"02":(["str":32,"magapg":2496,"apg":1152,"dex":43,"mp":93,"spg":1854,"cps":18,"spi":32,"con":45,"level":1,"hitg":1440,"color":0,"magdpg":2200,"dpg":1520,"MaxGrow":3500,"hp":457,"life":7950,"large":10,"mpg":3672,"ownerid":1851,"pettype":22013,"friend":300,"name":"野猪人宝宝","ele":({0,0,10,0,}),"inte":10,"headc":0,"dodg":1729,"skills":(["10901":(/1,0,/),]),"bind":0,"charactor":13839,"hpg":2744,"baobao":1,"fight_obj":0,]),])

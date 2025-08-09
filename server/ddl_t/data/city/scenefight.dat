@@ -1,0 +1,7 @@
+#/sys/task/scenefight.cpp
+SaveDatabase (["savetime":1598361319,])
+SaveDbase2 ([])
+LastOrder ({})
+LastInfo ([])
+Order ({6873,6914,6673,1158,6875,6916,1056,1062,1213,1053,})
+Info ([6875:(["bonus":10,"fail":0,"tie":0,"win":1,"name":"梦灵儿",]),6873:(["bonus":10,"fail":0,"tie":0,"win":1,"name":"梦魇丨靈児",]),1213:(["bonus":3,"fail":1,"tie":0,"win":0,"name":"永恒の风情",]),1056:(["bonus":10,"fail":0,"tie":0,"win":1,"name":"永恒の粒栗",]),1062:(["bonus":10,"fail":0,"tie":0,"win":1,"name":"永恒の弥央",]),1053:(["bonus":3,"fail":1,"tie":0,"win":0,"name":"永恒の微笑",]),6673:(["bonus":10,"fail":0,"tie":0,"win":1,"name":"最帅的玩家哦",]),6916:(["bonus":10,"fail":0,"tie":0,"win":1,"name":"最帅主教",]),6914:(["bonus":10,"fail":0,"tie":0,"win":1,"name":"机械战士",]),1158:(["bonus":10,"fail":0,"tie":0,"win":1,"name":"永恒の沐慕",]),])
